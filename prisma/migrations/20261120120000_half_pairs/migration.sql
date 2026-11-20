@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "Subitem" ALTER COLUMN "pairs" SET DATA TYPE DECIMAL(8,1);
+

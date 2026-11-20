@@ -46,7 +46,7 @@ export function serializeStyle(s: FullStyle) {
       date: dateToIso(x.date),
       price: x.price ? x.price.toFixed(2) : null,
       targetPrice: x.targetPrice ? x.targetPrice.toFixed(2) : null,
-      pairs: x.pairs,
+      pairs: x.pairs === null ? null : Number(x.pairs),
       trackingNumber: x.trackingNumber,
       description: x.description,
       photo: x.photo,

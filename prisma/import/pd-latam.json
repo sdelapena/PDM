@@ -1,0 +1,3043 @@
+{
+ "source": "PD Latam report 11.20.26",
+ "today": "2026-11-20",
+ "styles": [
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL5359",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-3.png",
+   "subitems": {
+    "4": {
+     "description": "Tripoli Mojave Desert - Lefarc // Should"
+    },
+    "5": {
+     "description": "FQ Ostrich Antique saddle OPU - ZINDER"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 191.75
+    },
+    "10": {
+     "description": "FQ Ostrich Antique saddle OPU - ZINDER"
+    },
+    "11": {
+     "description": "Tripoli Mojave Desert - Lefarc // Should"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-07-31"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 5.0,
+     "reqDate": "2026-07-31"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 3).\nSample#: OPU OST-3\nStatus (report): 2ND ROUND GOBY/SS SHIPPED IN production truck\nLeather 2 (full): Tripoli Mojave Desert - Lefarc // Shoulder Chocolate - Incuma\nPrototype qty / size: 1 · 9D\nPrototype ETD: Half pair with updated ostrich concept shipped sep/11\nPrototype comments: Ostrich for 2n round gobys/ss ETA nov/4\nGo Bys qty / ETD / due (USA): 5 · 3 prs to be shipped oct/12 in production truck\nSales Samples qty / ETD / due (USA): 18 · Shipped Nov/11 in production truck\nGo Bys & SS comments: 2nd round with updated ostrich concept"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL5372",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-4.png",
+   "subitems": {
+    "4": {
+     "description": "Bronco Olive - Lefarc"
+    },
+    "5": {
+     "description": "OPU Caiman Cognac - Zinder"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-04-15"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 239.5
+    },
+    "10": {
+     "description": "OPU Caiman Cognac - Zinder"
+    },
+    "11": {
+     "description": "Bronco Olive - Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 4).\nSample#: OPU CAIM-4\nStatus (report): GOBYS/SS IN PROCESS\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-04-15\nPrototype comments: Updated price sent Oct/30 / Previous price $219.85\nGo Bys qty / ETD / due (USA): 5 · Shipped Nov/11 in production truck · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · Shipped Nov/11 in production truck · 2026-11-01\nGo Bys & SS comments: Vaqueras will present 1 pair lasted to approve caiman"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL5360",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-5.png",
+   "subitems": {
+    "4": {
+     "description": "Rhino loco matcha-Lefarc"
+    },
+    "5": {
+     "description": "Cognac FQ ost-TBS"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 191.8
+    },
+    "10": {
+     "description": "Cognac FQ ost-TBS"
+    },
+    "11": {
+     "description": "Rhino loco matcha-Lefarc"
+    },
+    "13": {
+     "status": "IN_PROCESS",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17",
+     "confDate": "2026-11-16"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17",
+     "confDate": "2026-12-01"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 5).\nSample#: CUTTER-1\nStatus (report): GOBYS/SS IN PROCES, 2 SKU'S SS SHIPPED ETA NOV/2ND\nPrototype qty / size: 1 · 9D\nPrototype ETD: Proto from Dante Shipped jul/15\nPrototype comments: Prices sent Aug/18 / Vaqueras proto ECD oct/5\nGo Bys qty / ETD / due (USA): 5 · 2026-12-01 · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · 2026-11-16 · 2026-11-01"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL5361",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-6.png",
+   "subitems": {
+    "4": {
+     "description": "Rhino loco blue sky-lefarc"
+    },
+    "5": {
+     "description": "umber FQ Ost-TBS"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 191.8
+    },
+    "10": {
+     "description": "umber FQ Ost-TBS"
+    },
+    "11": {
+     "description": "Rhino loco blue sky-lefarc"
+    },
+    "13": {
+     "status": "IN_PROCESS",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17",
+     "confDate": "2026-11-16"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17",
+     "confDate": "2026-12-01"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 6).\nSample#: CUTTER-2\nStatus (report): GOBYS/SS IN PROCES, 2 SKU'S SS SHIPPED ETA NOV/2ND\nPrototype qty / size: 1 · 9D\nPrototype ETD: Proto from Dante Shipped jul/15\nPrototype comments: Prices sent Aug/18 / Vaqueras proto finished Sep/25\nGo Bys qty / ETD / due (USA): 5 · 2026-12-01 · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · 2026-11-16 · 2026-11-01"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL5362",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-7.png",
+   "subitems": {
+    "4": {
+     "description": "Rhino Loco Amber-lefarc"
+    },
+    "5": {
+     "description": "Black FQ Ost-TBS"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 191.8
+    },
+    "10": {
+     "description": "Black FQ Ost-TBS"
+    },
+    "11": {
+     "description": "Rhino Loco Amber-lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17",
+     "confDate": "2026-12-01"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 7).\nSample#: CUTTER-3\nStatus (report): GOBYS/SS IN PROCES, 2 SKU'S SS SHIPPED ETA NOV/2ND\nPrototype qty / size: 1 · 9D\nPrototype ETD: Proto from Dante Shipped jul/15\nPrototype comments: Prices sent Aug/18 / Vaqueras prototype finished oct/02\nGo Bys qty / ETD / due (USA): 5 · 2026-12-01 · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · Shipped oct/30 · 2026-11-01\nGo Bys & SS comments: Salesmen samples shipped 1 pair in reprocess"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL5363",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-8.png",
+   "subitems": {
+    "4": {
+     "description": "Rhino Loco cornsilk-Lefarc"
+    },
+    "5": {
+     "description": "Kango tabac FQ-TBS"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 191.8
+    },
+    "10": {
+     "description": "Kango tabac FQ-TBS"
+    },
+    "11": {
+     "description": "Rhino Loco cornsilk-Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17",
+     "confDate": "2026-12-01"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 8).\nSample#: CUTTER-4\nStatus (report): GOBYS/SS IN PROCES, 2 SKU'S SS SHIPPED ETA NOV/2ND\nPrototype qty / size: 1 · 9D\nPrototype ETD: Proto from Dante Shipped jul/15\nPrototype comments: Prices sent Aug/18 / Vaqueras proto finished Sep/25\nGo Bys qty / ETD / due (USA): 5 · 2026-12-01 · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · Shipped oct/30 · 2026-11-01\nGo Bys & SS comments: Salesmen samples shipped"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL3227L",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-9.png",
+   "subitems": {
+    "4": {
+     "description": "Nacre Cognac - Lefarc"
+    },
+    "5": {
+     "description": "Hunting Oily Cognac - Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 111.55
+    },
+    "10": {
+     "description": "Hunting Oily Cognac - Lefarc"
+    },
+    "11": {
+     "description": "Nacre Cognac - Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 9).\nSample#: 1911W-1\nStatus (report): GOBYS/SS IN PROCES, 2 SKU'S SS SHIPPED ETA NOV/2ND\nPrototype qty / size: 1 · 7B\nPrototype ETD: shipped May/26\nPrototype comments: Rvsd prices sent oct/8 / Pullover approved sep/29\nGo Bys qty / ETD / due (USA): 5 · Shipped oct/30 · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · Shipped oct/30 · 2026-11-01"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL3226L",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-10.png",
+   "subitems": {
+    "4": {
+     "description": "Nacre Navy - Lefarc"
+    },
+    "5": {
+     "description": "Hunting Oily Navy - Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 111.55
+    },
+    "10": {
+     "description": "Hunting Oily Navy - Lefarc"
+    },
+    "11": {
+     "description": "Nacre Navy - Lefarc"
+    },
+    "13": {
+     "status": "IN_PROCESS",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17",
+     "confDate": "2026-11-16"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 10).\nSample#: 1911W-2\nStatus (report): GOBYS/SS IN PROCES, 2 SKU'S SS SHIPPED ETA NOV/2ND\nPrototype qty / size: 1 · 7B\nPrototype ETD: shipped 11/06/2026\nPrototype comments: Rvsd prices sent oct/8 / Pullover approved sep/29\nGo Bys qty / ETD / due (USA): 5 · Finished / shipping nov/17 · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · 2026-11-16 · 2026-11-01"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL3231L",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-11.png",
+   "subitems": {
+    "4": {
+     "description": "Nacre Sand - Lefarc"
+    },
+    "5": {
+     "description": "Hunting Silky Dark Grey - Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 111.55
+    },
+    "10": {
+     "description": "Hunting Silky Dark Grey - Lefarc"
+    },
+    "11": {
+     "description": "Nacre Sand - Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 11).\nSample#: 1911W-3\nStatus (report): GOBYS/SS IN PROCES, 2 SKU'S SS SHIPPED ETA NOV/2ND\nPrototype qty / size: 1 · 7B\nPrototype ETD: shippedn 11/06/2026\nPrototype comments: Rvsd prices sent oct/8 / Pullover approved sep/29\nGo Bys qty / ETD / due (USA): 5 · Shipped oct/30 · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · Shipped oct/30 · 2026-11-01\nGo Bys & SS comments: 2 prs to be processed"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TL3232L",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-12.png",
+   "subitems": {
+    "4": {
+     "description": "Nacre  Steel Blue - Lefarc"
+    },
+    "5": {
+     "description": "Hunting Silky Camel - Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 111.55
+    },
+    "10": {
+     "description": "Hunting Silky Camel - Lefarc"
+    },
+    "11": {
+     "description": "Nacre  Steel Blue - Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 5.0,
+     "reqDate": "2026-08-17"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 12).\nSample#: 1911W-4\nStatus (report): GOBYS/SS IN PROCES, 2 SKU'S SS SHIPPED ETA NOV/2ND\nPrototype qty / size: 1 · 7B\nPrototype ETD: shipped May/26\nPrototype comments: Rvsd prices sent oct/8 / Pullover approved sep/29\nGo Bys qty / ETD / due (USA): 5 · Shipped nov/10 · 2026-11-01\nSales Samples qty / ETD / due (USA): 18 · Shipped nov/10 · 2026-11-01"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "OPU CAIM-5",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-13.png",
+   "subitems": {
+    "4": {
+     "description": "Bronco Olive - Lefarc"
+    },
+    "5": {
+     "description": "OPU Caiman Black - Zinder"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 239.5
+    },
+    "10": {
+     "description": "OPU Caiman Black - Zinder"
+    },
+    "11": {
+     "description": "Bronco Olive - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 13).\nStatus (report): PRTOTO REQUESTED\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped in production truck Nov/11\nPrototype comments: Price in negociation"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "1911 CUTROO-1",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-14.png",
+   "subitems": {
+    "4": {
+     "description": "Steel Blue - Dandelion Nacre - Lefarc"
+    },
+    "5": {
+     "description": "Burbank Kangaroo - Tan - Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 146.1
+    },
+    "10": {
+     "description": "Burbank Kangaroo - Tan - Lefarc"
+    },
+    "11": {
+     "description": "Steel Blue - Dandelion Nacre - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 14).\nStatus (report): PROTOTYPES IN PROCESS\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped sep/23 in production truck\nPrototype comments: Prices sent sep/29\n--- 1st prototype above. 2nd prototype (1911 CUTROO-1 2ND PROTO, row 19) ---\nStatus (report): PROTO REQUESTED\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "1911 CUTROO-2",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-15.png",
+   "subitems": {
+    "4": {
+     "description": "Cognac-Dandelion nacre-Lefarc"
+    },
+    "5": {
+     "description": "Burbank Kangaroo - Cooper - Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 146.1
+    },
+    "10": {
+     "description": "Burbank Kangaroo - Cooper - Lefarc"
+    },
+    "11": {
+     "description": "Cognac-Dandelion nacre-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 15).\nStatus (report): PROTOTYPES IN PROCESS\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped sep/23 in production truck\nPrototype comments: Prices sent sep/29"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "1911 CUTROO-3",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-16.png",
+   "subitems": {
+    "4": {
+     "description": "Black - Dandelion Nacre - Lefarc"
+    },
+    "5": {
+     "description": "Burbank Kangaroo - Black - Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 146.1
+    },
+    "10": {
+     "description": "Burbank Kangaroo - Black - Lefarc"
+    },
+    "11": {
+     "description": "Black - Dandelion Nacre - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 16).\nStatus (report): PROTOTYPES IN PROCESS\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped sep/23 in production truck\nPrototype comments: Prices sent sep/29"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "1911 CUTROO-4",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-17.png",
+   "subitems": {
+    "4": {
+     "description": "Olive - Reset Pandora - Lefarc"
+    },
+    "5": {
+     "description": "Fawn K Kangaroo - Chocolate - Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 139.0
+    },
+    "10": {
+     "description": "Fawn K Kangaroo - Chocolate - Lefarc"
+    },
+    "11": {
+     "description": "Olive - Reset Pandora - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 17).\nStatus (report): PROTOTYPES IN PROCESS\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped sep/23 in production truck\nPrototype comments: Prices sent sep/29"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "1911 CUTROO-5",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-18.png",
+   "subitems": {
+    "4": {
+     "description": "Black - Reset Pandora - Lefarc"
+    },
+    "5": {
+     "description": "Fawn K Kangaroo - Black - Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 139.0
+    },
+    "10": {
+     "description": "Fawn K Kangaroo - Black - Lefarc"
+    },
+    "11": {
+     "description": "Black - Reset Pandora - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 18).\nStatus (report): PROTOTYPES IN PROCESS\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped sep/23 in production truck\nPrototype comments: Prices sent sep/29"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BUCKAROO",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-20.png",
+   "subitems": {
+    "5": {
+     "description": "ANY LEATHER"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-07-07"
+    },
+    "10": {
+     "description": "ANY LEATHER"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 20).\nStatus (report): Prototype shipped\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-07-07\nPrototype comments: Reviewed in Paul´s visit July // Proto shipped Fedex 08/11"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BUCKAROO-2",
+   "lineBuilder": "Bubba",
+   "photo": "vaqueras-21.png",
+   "subitems": {
+    "5": {
+     "description": "ANY LEATHER"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "10": {
+     "description": "ANY LEATHER"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 21).\nStatus (report): Prototype in process\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped sep/14"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TLBUCK-01",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-22.png",
+   "subitems": {
+    "4": {
+     "description": "Volcano Navy - Cubasa"
+    },
+    "5": {
+     "description": "Wild soft boar grey - C. Bisonte"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-11-06"
+    },
+    "10": {
+     "description": "Wild soft boar grey - C. Bisonte"
+    },
+    "11": {
+     "description": "Volcano Navy - Cubasa"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 22).\nStatus (report): Leathers request submited, pending to complete specs.\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-06\nPrototype comments: Panel shipped oct/27"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TLBUCK-02",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-23.png",
+   "subitems": {
+    "4": {
+     "description": "Volcano grafito - Cubasa"
+    },
+    "5": {
+     "description": "Wild soft boar ladrillo - C. Bisonte"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-11-06"
+    },
+    "10": {
+     "description": "Wild soft boar ladrillo - C. Bisonte"
+    },
+    "11": {
+     "description": "Volcano grafito - Cubasa"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 23).\nStatus (report): Leathers request submited, pending to complete specs.\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-06\nPrototype comments: Panel shipped oct/27"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TLBUCK-03",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-24.png",
+   "subitems": {
+    "4": {
+     "description": "Volcano Mistic green - Cubasa"
+    },
+    "5": {
+     "description": "Wild soft boar mantequilla - C. Bisonte"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-11-06"
+    },
+    "10": {
+     "description": "Wild soft boar mantequilla - C. Bisonte"
+    },
+    "11": {
+     "description": "Volcano Mistic green - Cubasa"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 24).\nStatus (report): Leathers request submited, pending to complete specs.\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-06\nPrototype comments: Panel shipped oct/27"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TLBUCK-04",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-25.png",
+   "subitems": {
+    "4": {
+     "description": "Outsider Khaki-Lefarc"
+    },
+    "5": {
+     "description": "Crazy eagle bronce-Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-06"
+    },
+    "10": {
+     "description": "Crazy eagle bronce-Lefarc"
+    },
+    "11": {
+     "description": "Outsider Khaki-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 25).\nStatus (report): Leathers request submited, pending to complete specs.\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-06"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TLBUCK-05",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-26.png",
+   "subitems": {
+    "4": {
+     "description": "Outsider tangerine-Lefarc"
+    },
+    "5": {
+     "description": "Crazy eagle black-Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-06"
+    },
+    "10": {
+     "description": "Crazy eagle black-Lefarc"
+    },
+    "11": {
+     "description": "Outsider tangerine-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 26).\nStatus (report): Leathers request submited, pending to complete specs.\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-06"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TLBUCK-06",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-27.png",
+   "subitems": {
+    "4": {
+     "description": "Outsider eucalipto-Lefarc"
+    },
+    "5": {
+     "description": "Crazy eagle black-Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-27"
+    },
+    "10": {
+     "description": "Crazy eagle black-Lefarc"
+    },
+    "11": {
+     "description": "Outsider eucalipto-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 27).\nStatus (report): Leathers request submited, pending to complete specs.\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-27"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "TLBUCK-07",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-28.png",
+   "subitems": {
+    "4": {
+     "description": "Outsider Khaki-Lefarc"
+    },
+    "5": {
+     "description": "Eagle Canela-Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Eagle Canela-Lefarc"
+    },
+    "11": {
+     "description": "Outsider Khaki-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 28).\nStatus (report): Leathers request submited, pending to complete specs.\nPrototype qty / size: 1 · 9D\nPrototype ETD: 27-11"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "CHEL-01",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-29.png",
+   "subitems": {
+    "5": {
+     "description": "Eagle"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-03-11"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 97.4
+    },
+    "10": {
+     "description": "Eagle"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 29).\nPrototype qty / size: 1 · 9.5D\nPrototype ETD: 2026-03-11\nPrototype comments: Shipped by Fedex 03/11 / Price sent May/29"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "CHEL-02",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-30.png",
+   "subitems": {
+    "5": {
+     "description": "Eagle black-lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-11"
+    },
+    "10": {
+     "description": "Eagle black-lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 30).\nStatus (report): Prototype requested\nPrototype qty / size: 1 · 9.5D\nPrototype ETD: 2026-11-11\nPrototype comments: Use alternative leather eagle from Antares"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BOAR-1",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-31.png",
+   "subitems": {
+    "4": {
+     "description": "Denim Midnigth-Lefarc"
+    },
+    "5": {
+     "description": "Wild soft boar grey - C. Bisonte"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Wild soft boar grey - C. Bisonte"
+    },
+    "11": {
+     "description": "Denim Midnigth-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 31).\nStatus (report): Leathers request submited, peding to submit specs to factory\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BOAR-2",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-32.png",
+   "subitems": {
+    "4": {
+     "description": "Denim ligth blue -Lefarc"
+    },
+    "5": {
+     "description": "Wild soft boar mantequilla - C. Bisonte"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Wild soft boar mantequilla - C. Bisonte"
+    },
+    "11": {
+     "description": "Denim ligth blue -Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 32).\nStatus (report): Leathers request submited, peding to submit specs to factory\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BOAR-3",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-33.png",
+   "subitems": {
+    "4": {
+     "description": "Denim Indigo-Lefarc"
+    },
+    "5": {
+     "description": "Wild soft boar ladrillo - C. Bisonte"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Wild soft boar ladrillo - C. Bisonte"
+    },
+    "11": {
+     "description": "Denim Indigo-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 33).\nStatus (report): Leathers request submited, peding to submit specs to factory\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BB27-1",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-34.png",
+   "subitems": {
+    "4": {
+     "description": "Bronco Cornsilk-Lefarc"
+    },
+    "5": {
+     "description": "Wild soft boar mantequilla - C. Bisonte"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Wild soft boar mantequilla - C. Bisonte"
+    },
+    "11": {
+     "description": "Bronco Cornsilk-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 34).\nStatus (report): Leathers request submited, peding to submit specs to factory\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BB27-2",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-35.png",
+   "subitems": {
+    "4": {
+     "description": "Bronco Black-Lefarc"
+    },
+    "5": {
+     "description": "Wild soft boar grey - C. Bisonte"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Wild soft boar grey - C. Bisonte"
+    },
+    "11": {
+     "description": "Bronco Black-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 35).\nStatus (report): Leathers request submited, peding to submit specs to factory\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BB27-3",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-36.png",
+   "subitems": {
+    "4": {
+     "description": "Bronco Olive - Lefarc"
+    },
+    "5": {
+     "description": "Crazy TDY Tobbaco-Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Crazy TDY Tobbaco-Lefarc"
+    },
+    "11": {
+     "description": "Bronco Olive - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 36).\nStatus (report): Leathers request submited, peding to submit specs to factory\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BB27-4",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-37.png",
+   "subitems": {
+    "4": {
+     "description": "Bronco Black-Lefarc"
+    },
+    "5": {
+     "description": "Crazy TDY black - Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Crazy TDY black - Lefarc"
+    },
+    "11": {
+     "description": "Bronco Black-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 37).\nStatus (report): Leathers request submited, peding to submit specs to factory\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "BB27-5",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-38.png",
+   "subitems": {
+    "4": {
+     "description": "Bronco blue sky-Lefarc"
+    },
+    "5": {
+     "description": "Thundera antique saddle-Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Thundera antique saddle-Lefarc"
+    },
+    "11": {
+     "description": "Bronco blue sky-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 38).\nStatus (report): Leathers request submited, peding to submit specs to factory\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "RN-01",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-39.png",
+   "subitems": {
+    "4": {
+     "description": "Potro loco tangerine - Lefarc"
+    },
+    "5": {
+     "description": "Boar chocolate-Krom"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Boar chocolate-Krom"
+    },
+    "11": {
+     "description": "Potro loco tangerine - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 39).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "RN-02",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-40.png",
+   "subitems": {
+    "4": {
+     "description": "Potro loco ink grey-Lefarc"
+    },
+    "5": {
+     "description": "Boar Black-Krom"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Boar Black-Krom"
+    },
+    "11": {
+     "description": "Potro loco ink grey-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 40).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "RN-03",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-41.png",
+   "subitems": {
+    "4": {
+     "description": "Potro loco dark forest - Lefarc"
+    },
+    "5": {
+     "description": "Boar cognac - Krom"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Boar cognac - Krom"
+    },
+    "11": {
+     "description": "Potro loco dark forest - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 41).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "RN-04",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-42.png",
+   "subitems": {
+    "4": {
+     "description": "Ragnar Ivory-Curtiembres"
+    },
+    "5": {
+     "description": "Crazy TDY Tobbaco-Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Crazy TDY Tobbaco-Lefarc"
+    },
+    "11": {
+     "description": "Ragnar Ivory-Curtiembres"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 42).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "RN-05",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-43.png",
+   "subitems": {
+    "4": {
+     "description": "Madrid café-Curtiembres"
+    },
+    "5": {
+     "description": "Crazy TDY black - Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Crazy TDY black - Lefarc"
+    },
+    "11": {
+     "description": "Madrid café-Curtiembres"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 43).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "RN-06",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-44.png",
+   "subitems": {
+    "4": {
+     "description": "Barcelona verde bosque-Curtiembres"
+    },
+    "5": {
+     "description": "Crazy TDY Coganc-Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Crazy TDY Coganc-Lefarc"
+    },
+    "11": {
+     "description": "Barcelona verde bosque-Curtiembres"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 44).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "Pullover",
+   "lineBuilder": "Joshua",
+   "photo": null,
+   "subitems": {
+    "4": {
+     "description": "Black goat"
+    },
+    "5": {
+     "description": "black goat"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "black goat"
+    },
+    "11": {
+     "description": "Black goat"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 45).\nStatus (report): Sample requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "DR-ZIP-JS",
+   "lineBuilder": "Joshua",
+   "photo": null,
+   "subitems": {
+    "4": {
+     "description": "Black goat"
+    },
+    "5": {
+     "description": "Black glazed lizard teju-PM"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Black glazed lizard teju-PM"
+    },
+    "11": {
+     "description": "Black goat"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 46).\nStatus (report): Sample requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "1911RO-1",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-47.png",
+   "subitems": {
+    "4": {
+     "description": "Rhino loco matcha-Lefarc"
+    },
+    "5": {
+     "description": "Sogano tan - Concurmex"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Sogano tan - Concurmex"
+    },
+    "11": {
+     "description": "Rhino loco matcha-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 47).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Vaqueras",
+   "pdNumber": "1911RO-2",
+   "lineBuilder": "Paul",
+   "photo": "vaqueras-48.png",
+   "subitems": {
+    "4": {
+     "description": "Rhino loco lino - Lefarc"
+    },
+    "5": {
+     "description": "Soganogrey -Concurmex"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Soganogrey -Concurmex"
+    },
+    "11": {
+     "description": "Rhino loco lino - Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Vaqueras tab, row 48).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D\nPrototype ETD: Pending ETD from Vaqueras"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ8207",
+   "lineBuilder": "Paul",
+   "photo": "dante-3.png",
+   "subitems": {
+    "4": {
+     "description": "Ranch Legacy - Black - Concurmex"
+    },
+    "5": {
+     "description": "Caiman - Black"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 228.51
+    },
+    "10": {
+     "description": "Caiman - Black"
+    },
+    "11": {
+     "description": "Ranch Legacy - Black - Concurmex"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-11"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-11"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 3).\nSample#: AQHA CAIMAN-1\nStatus (report): Shipped ETA Nov/3rd\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped in priduction truck 11/may/2026\nPrototype comments: Price updted oct/05 sent\nGo Bys qty / ETD / due (USA): 4 · Shipped Oct/23\nSales Samples qty / ETD / due (USA): 18 · Shipped Oct/23 · 2026-11-01\nGo Bys & SS comments: Shipped with broker to the border\nNotes: Bestway C Logistic"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ8208",
+   "lineBuilder": "Paul",
+   "photo": "dante-4.png",
+   "subitems": {
+    "4": {
+     "description": "Pandora - Turin - Lefarc"
+    },
+    "5": {
+     "description": "Caiman - Chocolate"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 227.68
+    },
+    "10": {
+     "description": "Caiman - Chocolate"
+    },
+    "11": {
+     "description": "Pandora - Turin - Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-11"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-11"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 4).\nSample#: AQHA CAIMAN-3\nStatus (report): Shipped ETA Nov/3rd\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped in priduction truck 11/may/2026\nPrototype comments: Price updated oct/05 sent\nGo Bys qty / ETD / due (USA): 4 · Shipped Oct/23\nSales Samples qty / ETD / due (USA): 18 · Shipped Oct/23 · 2026-11-01\nGo Bys & SS comments: Shipped with broker to the border\nNotes: DELIVERED NOV/12"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ8050",
+   "lineBuilder": "Paul",
+   "photo": "dante-5.png",
+   "subitems": {
+    "4": {
+     "description": "Bronco - Blue Sky - Lefarc"
+    },
+    "5": {
+     "description": "FQ Ostrich - Black-Zinder"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 186.7
+    },
+    "10": {
+     "description": "FQ Ostrich - Black-Zinder"
+    },
+    "11": {
+     "description": "Bronco - Blue Sky - Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-12"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-12"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 5).\nSample#: AQHA CAIMAN-4\nStatus (report): Shipped ETA Nov/2\nPrototype qty / size: 0 · 9D\nPrototype ETD: TBD\nPrototype comments: Price updated oct/05 sent\nGo Bys qty / ETD / due (USA): 4 · Shipped oct/30\nSales Samples qty / ETD / due (USA): 18 · Shipped oct/30 · 2026-11-01\nGo Bys & SS comments: gobys/SS finished\nNotes: https://www.fedex.com/fedextrack/?trknbr=879481383807&trkqual=2461344000~879481383807~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ8051",
+   "lineBuilder": "Paul",
+   "photo": "dante-6.png",
+   "subitems": {
+    "4": {
+     "description": "Ranch Legacy - Limber pine - Concurmex"
+    },
+    "5": {
+     "description": "FQ Ostrich KangoTobac-Zinder"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 189.98
+    },
+    "10": {
+     "description": "FQ Ostrich KangoTobac-Zinder"
+    },
+    "11": {
+     "description": "Ranch Legacy - Limber pine - Concurmex"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-12"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-12"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 6).\nSample#: AQHA CAIMAN-2\nStatus (report): Shipped ETA Nov/2\nPrototype qty / size: 0 · 9D\nPrototype ETD: TBD\nPrototype comments: Price updated oct/05 sent\nGo Bys qty / ETD / due (USA): 4 · Shipped oct/30\nSales Samples qty / ETD / due (USA): 18 · Shipped oct/30 · 2026-11-01\nGo Bys & SS comments: gobys/SS finished\nNotes: DELIVERED NOV/9"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ7555L",
+   "lineBuilder": "Paul",
+   "photo": "dante-7.png",
+   "subitems": {
+    "4": {
+     "description": "Samoa shell-Bretco"
+    },
+    "5": {
+     "description": "Old soul olive-Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 115.52
+    },
+    "10": {
+     "description": "Old soul olive-Lefarc"
+    },
+    "11": {
+     "description": "Samoa shell-Bretco"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-12"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-12"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 7).\nSample#: AQHA COW-1\nStatus (report): Shipped & Delivered\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped May/12\nGo Bys qty / ETD / due (USA): 4 · Shipped oct/16\nSales Samples qty / ETD / due (USA): 18 · shipped oct/16 · 2026-11-01\nGo Bys & SS comments: gobys/SS finished"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ7553L",
+   "lineBuilder": "Paul",
+   "photo": "dante-8.png",
+   "subitems": {
+    "4": {
+     "description": "Tripoli cuoio-Lefarc"
+    },
+    "5": {
+     "description": "Eagle soft navy-Lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 116.3
+    },
+    "10": {
+     "description": "Eagle soft navy-Lefarc"
+    },
+    "11": {
+     "description": "Tripoli cuoio-Lefarc"
+    },
+    "13": {
+     "status": "IN_PROCESS",
+     "pairs": 18.0,
+     "reqDate": "2026-08-12",
+     "confDate": "2026-10-21"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.0,
+     "reqDate": "2026-08-12",
+     "confDate": "2026-10-21"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 8).\nSample#: AQHA COW-2\nStatus (report): Shipped & Delivered\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped May/12\nPrototype comments: Price sent Jun/10, updated prices sent sep/29 / Pending Antares leather validation pairs NOV 20\nPrice (report): $120.15-$116.30\nGo Bys qty / ETD / due (USA): 4 · 2026-10-21\nSales Samples qty / ETD / due (USA): 18 · 2026-10-21 · 2026-11-01\nGo Bys & SS comments: gobys/SS finished"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ7554L",
+   "lineBuilder": "Paul",
+   "photo": "dante-9.png",
+   "subitems": {
+    "4": {
+     "description": "Tripoli blue sky-Lefarc"
+    },
+    "5": {
+     "description": "Eagle soft etiope-lefarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 116.3
+    },
+    "10": {
+     "description": "Eagle soft etiope-lefarc"
+    },
+    "11": {
+     "description": "Tripoli blue sky-Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-12"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-12"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 9).\nSample#: AQHA COW-3\nStatus (report): Shipped & Delivered\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped May/12\nPrototype comments: Price sent Jun/10, updated prices sent sep/29\nPrice (report): $120.15-$116.30\nGo Bys qty / ETD / due (USA): 4 · Shipped oct/16\nSales Samples qty / ETD / due (USA): 18 · shipped oct/16 · 2026-11-01\nGo Bys & SS comments: 1 pair reprocessed ETD Nov/3"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ8615L",
+   "lineBuilder": "Paul",
+   "photo": "dante-10.png",
+   "subitems": {
+    "4": {
+     "description": "Ranch Legacy - Black - Concurmex"
+    },
+    "5": {
+     "description": "FQ Ostrich - Black-Zinder"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 181.9
+    },
+    "10": {
+     "description": "FQ Ostrich - Black-Zinder"
+    },
+    "11": {
+     "description": "Ranch Legacy - Black - Concurmex"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-17"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 10).\nSample#: AQHA FQ OST -1\nStatus (report): Shipped ETA Nov/2\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped may/18 2025\nPrototype comments: Price confirmed by Dante Aug/25\nGo Bys qty / ETD / due (USA): 4 · Shipped oct/30\nSales Samples qty / ETD / due (USA): 18 · Shipped oct/30 · 2026-11-01\nGo Bys & SS comments: gobys/SS finished\nNotes: https://www.fedex.com/fedextrack/?trknbr=879484939048&trkqual=2461344000~879484939048~FX\nNotes: https://www.fedex.com/fedextrack/?trknbr=879454013029&trkqual=2461344000~879454013029~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "AQ8616L",
+   "lineBuilder": "Paul",
+   "photo": "dante-11.png",
+   "subitems": {
+    "4": {
+     "description": "Pandora Cherry-Lefarc"
+    },
+    "5": {
+     "description": "FQ Ostrich KangoTobac-Zinder"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 181.9
+    },
+    "10": {
+     "description": "FQ Ostrich KangoTobac-Zinder"
+    },
+    "11": {
+     "description": "Pandora Cherry-Lefarc"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-17"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-17"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 11).\nSample#: AQHA FQ OST -2\nStatus (report): Shipped ETA Nov/2\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped may/18 2025\nPrototype comments: Price confirmed by Dante Aug/25\nGo Bys qty / ETD / due (USA): 4 · Shipped oct/30\nSales Samples qty / ETD / due (USA): 18 · Shipped oct/30 · 2026-11-01\nGo Bys & SS comments: gobys/SS finished\nNotes: SS DELIVERED NOV/6\nNotes: Gobys DELIVERED NOV/6"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "VF5811",
+   "lineBuilder": "Joshua",
+   "photo": "dante-12.png",
+   "subitems": {
+    "5": {
+     "description": "Ivory cow-Acmod"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 92.88
+    },
+    "10": {
+     "description": "Ivory cow-Acmod"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-05"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-05",
+     "confDate": "2026-10-13"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 12).\nSample#: LDBY-FLORAL-01\nStatus (report): Shipped & delivered, 4 pairs reporcessed shipped\nPrototype qty / size: 1 · 7B\nPrototype ETD: Proto shipped Jul/17\nPrototype comments: Price sent oct/16\nGo Bys qty / ETD / due (USA): 4 · 2026-10-13\nSales Samples qty / ETD / due (USA): 18 · Shipped OCT/12      1 pair reprocessed shipped NOV 9 · 2026-11-01\nGo Bys & SS comments: shipped oct/12\nNotes: TRACKING"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "VF5812",
+   "lineBuilder": "Joshua",
+   "photo": "dante-13.png",
+   "subitems": {
+    "5": {
+     "description": "Texas Black cow-Acmod"
+    },
+    "6": {
+     "status": "NA"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 92.21
+    },
+    "10": {
+     "description": "Texas Black cow-Acmod"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-05"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-05",
+     "confDate": "2026-10-13"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 13).\nSample#: LDBY-FLORAL-01\nStatus (report): Shipped & delivered, 4 pairs reporcessed shipped\nPrototype comments: Price sent oct/16\nGo Bys qty / ETD / due (USA): 4 · 2026-10-13\nSales Samples qty / ETD / due (USA): 18 · Shipped OCT/12 · 2026-11-01\nGo Bys & SS comments: shipped oct/12\nNotes: https://www.fedex.com/fedextrack/?trknbr=879932654881&trkqual=2461355000~879932654881~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "VF5813",
+   "lineBuilder": "Joshua",
+   "photo": "dante-14.png",
+   "subitems": {
+    "5": {
+     "description": "Texas whiskey cow-Acmod"
+    },
+    "6": {
+     "status": "NA"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 92.21
+    },
+    "10": {
+     "description": "Texas whiskey cow-Acmod"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-05"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-05",
+     "confDate": "2026-10-13"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 14).\nSample#: LDBY-FLORAL-01\nStatus (report): Shipped & delivered, 4 pairs reporcessed shipped\nPrototype comments: Price sent oct/16\nGo Bys qty / ETD / due (USA): 4 · 2026-10-13\nSales Samples qty / ETD / due (USA): 18 · Shipped OCT/12 · 2026-11-01\nGo Bys & SS comments: shipped oct/12\nNotes: DELIVERED NOV/11"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "VF5875",
+   "lineBuilder": "Joshua",
+   "photo": "dante-15.png",
+   "subitems": {
+    "5": {
+     "description": "Ivory cow-Acmod"
+    },
+    "6": {
+     "status": "NA"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 88.78
+    },
+    "10": {
+     "description": "Ivory cow-Acmod"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-05"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-05",
+     "confDate": "2026-10-13"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 15).\nSample#: LDBY-WRAP-01\nStatus (report): Shipped & delivered, 4 pairs reporcessed shipped\nPrototype comments: Price sent oct/16\nGo Bys qty / ETD / due (USA): 4 · 2026-10-13\nSales Samples qty / ETD / due (USA): 18 · Shipped OCT/12      1 pair reprocessed shipped NOV 9 · 2026-11-01\nGo Bys & SS comments: shipped oct/12"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "VF5876",
+   "lineBuilder": "Joshua",
+   "photo": "dante-16.png",
+   "subitems": {
+    "5": {
+     "description": "Texas Black cow-Acmod"
+    },
+    "6": {
+     "status": "NA"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 88.22
+    },
+    "10": {
+     "description": "Texas Black cow-Acmod"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-05"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-05",
+     "confDate": "2026-10-13"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 16).\nSample#: LDBY-WRAP-01\nStatus (report): Shipped & delivered, 4 pairs reporcessed shipped\nPrototype comments: Price sent oct/16\nGo Bys qty / ETD / due (USA): 4 · 2026-10-13\nSales Samples qty / ETD / due (USA): 18 · Shipped OCT/12.     2 pairs reprocessed shipped NOV 9 · 2026-11-01\nGo Bys & SS comments: shipped oct/12"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "VF5877",
+   "lineBuilder": "Joshua",
+   "photo": "dante-17.png",
+   "subitems": {
+    "5": {
+     "description": "Texas whiskey cow-Acmod"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 88.22
+    },
+    "10": {
+     "description": "Texas whiskey cow-Acmod"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-08-05"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.0,
+     "reqDate": "2026-08-05",
+     "confDate": "2026-10-13"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 17).\nSample#: LDBY-WRAP-01\nStatus (report): Shipped & delivered, 4 pairs reporcessed shipped\nPrototype qty / size: 1 · 7B\nPrototype ETD: Proto shipped Jul/17\nPrototype comments: Price sent oct/16\nGo Bys qty / ETD / due (USA): 4 · 2026-10-13\nSales Samples qty / ETD / due (USA): 18 · Shipped OCT/12 · 2026-11-01\nGo Bys & SS comments: shipped oct/12"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "VF5818",
+   "lineBuilder": "Joshua",
+   "photo": "dante-19.png",
+   "subitems": {
+    "5": {
+     "description": "Texas Blush cow-Acmod"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 95.32
+    },
+    "10": {
+     "description": "Texas Blush cow-Acmod"
+    },
+    "13": {
+     "status": "REQUESTED",
+     "reqDate": "2026-10-29"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.0,
+     "reqDate": "2026-10-29"
+    },
+    "25": {
+     "status": "REQUESTED",
+     "confDate": "2026-12-18"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 19).\nSample#: FLORAL-P01\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped sep/10\nPrototype comments: Price sent sep/21\nGo Bys qty / ETD / due (USA): 4\nGo Bys & SS comments: Leathers ETA NOV 26\nFit samples qty / sizes / ETD / due: 4 prs · 6B,7B, 8B, 9B · 12/18/2026\nFit samples comments: In scaling process: last grading, and development of the sole and insole."
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "FLORAL-T01",
+   "lineBuilder": "Joshua",
+   "photo": "dante-20.png",
+   "subitems": {
+    "5": {
+     "description": "Texas Bermuda cow-Acmod"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 95.32
+    },
+    "10": {
+     "description": "Texas Bermuda cow-Acmod"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 20).\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped sep/10\nPrototype comments: Price sent sep/21"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "DR3843",
+   "lineBuilder": "Joshua",
+   "photo": "dante-21.png",
+   "subitems": {
+    "5": {
+     "description": "Blush suede-Antares"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 89.69
+    },
+    "10": {
+     "description": "Blush suede-Antares"
+    },
+    "13": {
+     "status": "REQUESTED",
+     "reqDate": "2026-10-29"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.0,
+     "reqDate": "2026-10-29",
+     "confDate": "2026-11-30"
+    },
+    "25": {
+     "status": "REQUESTED",
+     "confDate": "2026-12-18"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 21).\nSample#: LDBY-12-05\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped sep/10\nPrototype comments: Price sent Jul/23\nGo Bys qty / ETD / due (USA): 4 · 2026-11-30\nGo Bys & SS comments: Leathers ETA NOV12\nFit samples qty / sizes / ETD / due: 4prs · 6B,7B, 8B, 9B · 12/18/2026\nFit samples comments: In scaling process: last grading, and development of the sole and insole."
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "DR3844",
+   "lineBuilder": "Joshua",
+   "photo": "dante-22.png",
+   "subitems": {
+    "4": {
+     "description": "1 PR"
+    },
+    "5": {
+     "description": "Butter suede-Antares"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 89.69
+    },
+    "10": {
+     "description": "Butter suede-Antares"
+    },
+    "11": {
+     "description": "1 PR"
+    },
+    "13": {
+     "status": "REQUESTED",
+     "reqDate": "2026-10-29"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.0,
+     "reqDate": "2026-10-29",
+     "confDate": "2026-11-30"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 22).\nSample#: LDBY-12-06\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: Proto shipped Jul/17\nPrototype comments: Price sent Jul/23\nGo Bys qty / ETD / due (USA): 4 · 2026-11-30\nGo Bys & SS comments: Leathers ETA NOV12"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "DR3845",
+   "lineBuilder": "Joshua",
+   "photo": "dante-23.png",
+   "subitems": {
+    "5": {
+     "description": "Bermuda suede-Antares"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 89.69
+    },
+    "10": {
+     "description": "Bermuda suede-Antares"
+    },
+    "13": {
+     "status": "REQUESTED",
+     "reqDate": "2026-10-29"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.0,
+     "reqDate": "2026-10-29",
+     "confDate": "2026-11-30"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 23).\nSample#: LDBY-12-07\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped sep/10\nPrototype comments: Price sent Jul/23\nGo Bys qty / ETD / due (USA): 4 · 2026-11-30\nGo Bys & SS comments: Leathers ETA NOV12"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "DR3840",
+   "lineBuilder": "Joshua",
+   "photo": "dante-24.png",
+   "subitems": {
+    "5": {
+     "description": "Charol soft silver-Bernal"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 88.58
+    },
+    "10": {
+     "description": "Charol soft silver-Bernal"
+    },
+    "13": {
+     "status": "REQUESTED",
+     "reqDate": "2026-10-29"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.0,
+     "reqDate": "2026-10-29"
+    },
+    "25": {
+     "status": "REQUESTED",
+     "confDate": "2026-12-18"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 24).\nSample#: PAT12-D01\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: shipped Jul/02\nPrototype comments: Price sent Jul/13\nGo Bys qty / ETD / due (USA): 4\nGo Bys & SS comments: Leathers ETA NOV16\nFit samples qty / sizes / ETD / due: 4 prs · 6B,7B, 8B, 9B · 12/18/2026\nFit samples comments: In scaling process: last grading, and development of the sole and insole."
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "DR3841",
+   "lineBuilder": "Joshua",
+   "photo": "dante-25.png",
+   "subitems": {
+    "5": {
+     "description": "Pattent Rose gold-Bernal"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 93.91
+    },
+    "10": {
+     "description": "Pattent Rose gold-Bernal"
+    },
+    "13": {
+     "status": "REQUESTED",
+     "reqDate": "2026-10-29"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.0,
+     "reqDate": "2026-10-29"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 25).\nSample#: LDBY-12-ROSE\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped sep/10\nPrototype comments: Price sent sep/21\nGo Bys qty / ETD / due (USA): 4\nGo Bys & SS comments: Leathers ETA NOV16\n--- 1st prototype above. 2nd prototype (LDBY-12-ROSE-02, row 38) ---\nStatus (report): 2nd Prototypes Shipped\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped Nov 13\nPrototype comments: Shipped NOV/13\nNotes: TRACKING"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "LDBY-12-BRONZE",
+   "lineBuilder": "Joshua",
+   "photo": "dante-26.png",
+   "subitems": {
+    "5": {
+     "description": "Pattent Bronze-Bernal"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 93.91
+    },
+    "10": {
+     "description": "Pattent Bronze-Bernal"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 26).\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped sep/10\nPrototype comments: Price sent sep/21\n--- 1st prototype above. 2nd prototype (LDBY-12-BRONZE-02, row 39) ---\nStatus (report): 2nd Prototypes Shipped\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped Nov 13\nPrototype comments: Shipped NOV/13\nNotes: https://www.fedex.com/fedextrack/?trknbr=879992562849&trkqual=2461358000~879992562849~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "DR3842",
+   "lineBuilder": "Joshua",
+   "photo": "dante-27.png",
+   "subitems": {
+    "5": {
+     "description": "Pattent Copper-Bernal"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 93.91
+    },
+    "10": {
+     "description": "Pattent Copper-Bernal"
+    },
+    "13": {
+     "status": "REQUESTED",
+     "reqDate": "2026-10-29"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.0,
+     "reqDate": "2026-10-29"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 27).\nSample#: LDBY-12-COPPER\nStatus (report): Gobys and fit samples requested\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped sep/10\nPrototype comments: Price sent sep/21\nGo Bys qty / ETD / due (USA): 4\nGo Bys & SS comments: Leathers ETA NOV16\n--- 1st prototype above. 2nd prototype (LDBY-12-COPPER-02, row 40) ---\nStatus (report): 2nd Prototypes Shipped\nPrototype qty / size: 1 · 7B\nPrototype ETD: Shipped Nov 13\nPrototype comments: Shipped NOV/13\nNotes: ON WAY"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "GS-1",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-28.png",
+   "subitems": {
+    "4": {
+     "description": "Texas blue jean-AcMod"
+    },
+    "5": {
+     "description": "Pirarucu glazed choc-Zinder"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Pirarucu glazed choc-Zinder"
+    },
+    "11": {
+     "description": "Texas blue jean-AcMod"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 28).\nStatus (report): Prototypes finished / Pending CITES\nPrototype qty / size: 1 · 9D\nPrototype ETD: Finished Nov 3\nPrototype comments: Pending CITES DIC 4\nPrice: Pending price from Dante\nNotes: OSTRICH UPS TRACKING"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "GS-2",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-29.png",
+   "subitems": {
+    "4": {
+     "description": "Texas blue jean-AcMod"
+    },
+    "5": {
+     "description": "FQ. Ostrich choc-Zinder"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "FQ. Ostrich choc-Zinder"
+    },
+    "11": {
+     "description": "Texas blue jean-AcMod"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 29).\nStatus (report): Prototypes finished / Pending CITES\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped Nov 11\nPrototype comments: Shipped NOV 11\nPrice: Pending price from Dante\nNotes: 1Z117V9D0412490331"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "GS-3",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-30.png",
+   "subitems": {
+    "4": {
+     "description": "Texas saddle-AcMod"
+    },
+    "5": {
+     "description": "Pirarucu glazed mink - PM"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Pirarucu glazed mink - PM"
+    },
+    "11": {
+     "description": "Texas saddle-AcMod"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 30).\nStatus (report): Prototypes finished / Pending CITES\nPrototype qty / size: 1 · 9D\nPrototype ETD: Finished Nov 3\nPrototype comments: Pending CITES DIC 4\nPrice: Pending price from Dante\nNotes: DELIVERED NOV/12"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "GS-4",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-31.png",
+   "subitems": {
+    "4": {
+     "description": "Texas saddle-AcMod"
+    },
+    "5": {
+     "description": "FQ ostrich Umber bruciato-Zinder"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "FQ ostrich Umber bruciato-Zinder"
+    },
+    "11": {
+     "description": "Texas saddle-AcMod"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 31).\nStatus (report): Prototypes finished / Pending CITES\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped Nov 11\nPrototype comments: Shipped NOV 11\nPrice: Pending price from Dante"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "GS-5",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-32.png",
+   "subitems": {
+    "4": {
+     "description": "Texas chocolate-AcMod"
+    },
+    "5": {
+     "description": "Pirarucu Forest-Zinder"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Pirarucu Forest-Zinder"
+    },
+    "11": {
+     "description": "Texas chocolate-AcMod"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 32).\nStatus (report): Prototypes finished / Pending CITES\nPrototype qty / size: 1 · 9D\nPrototype ETD: Finished Oct 29\nPrototype comments: Pending CITES DIC 4\nPrice: Pending price from Dante"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "GS-6",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-33.png",
+   "subitems": {
+    "4": {
+     "description": "Texas chocolate-AcMod"
+    },
+    "5": {
+     "description": "FQ Ostrich Agave-Zinder"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "FQ Ostrich Agave-Zinder"
+    },
+    "11": {
+     "description": "Texas chocolate-AcMod"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 33).\nStatus (report): Prototypes finished / Pending CITES\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped Nov 11\nPrototype comments: Shipped NOV 11\nPrice: Pending price from Dante"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "LASSO-01",
+   "lineBuilder": "Edna",
+   "photo": "dante-34.png",
+   "subitems": {
+    "5": {
+     "description": "FATIMA VINO - Bernal"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "FATIMA VINO - Bernal"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 34).\nStatus (report): Prototypes requested\nPrototype qty / size: 1 · 7B\nPrototype comments: Panel review Nov/13"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "STAR-01",
+   "lineBuilder": "Edna",
+   "photo": "dante-35.png",
+   "subitems": {
+    "4": {
+     "description": "ZERA BLACK - Krom"
+    },
+    "5": {
+     "description": "CHAROL COCODRILO NEGRO - Bernal"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "CHAROL COCODRILO NEGRO - Bernal"
+    },
+    "11": {
+     "description": "ZERA BLACK - Krom"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 35).\nStatus (report): Prototypes requested\nPrototype qty / size: 1 · 7B\nPrototype comments: Panel review Nov/13"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "GAR15-01",
+   "lineBuilder": "Edna",
+   "photo": "dante-36.png",
+   "subitems": {
+    "4": {
+     "description": "ZERA COSMIC PETROL - Krom"
+    },
+    "5": {
+     "description": "MESTIZO MALTESA BROWN - Antares"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "MESTIZO MALTESA BROWN - Antares"
+    },
+    "11": {
+     "description": "ZERA COSMIC PETROL - Krom"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 36).\nStatus (report): Prototypes requested\nPrototype qty / size: 1 · 7B\nPrototype comments: Panel review Nov/13"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "LDBY-TRIAD-01",
+   "lineBuilder": "Joshua",
+   "photo": "dante-41.png",
+   "subitems": {
+    "4": {
+     "description": "1 PR BLACK"
+    },
+    "5": {
+     "description": "Texas Black cow-Acmod"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 92.25
+    },
+    "10": {
+     "description": "Texas Black cow-Acmod"
+    },
+    "11": {
+     "description": "1 PR BLACK"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 41).\nStatus (report): Prototypes Shipped\nPrototype qty / size: 1 · 7B\nPrototype ETD: Proto shipped Jul/17\nPrototype comments: Price sent Jul/23\nNotes: TRACKING"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "LDBY-TRIAD-02",
+   "lineBuilder": "Joshua",
+   "photo": "dante-42.png",
+   "subitems": {
+    "5": {
+     "description": "Texas Almond cow-Acmond"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Texas Almond cow-Acmond"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 42).\nStatus (report): Prototypes Shipped\nPrototype qty / size: 1 · 7B\nPrototype ETD: Leather ETA oct/9\nPrototype comments: Shipped OCt/29\nPrice: Pending price from Dante\nNotes: https://www.fedex.com/fedextrack/?trknbr=879428075100&trkqual=2461343000~879428075100~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "LDBY-TRIAD-03",
+   "lineBuilder": "Joshua",
+   "photo": "dante-43.png",
+   "subitems": {
+    "5": {
+     "description": "Texas whiskey cow-Acmod"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-10-09"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Texas whiskey cow-Acmod"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 43).\nStatus (report): Prototypes Shipped\nPrototype qty / size: 1 · 7B\nPrototype ETD: 2026-10-09\nPrototype comments: Shipped Oct/26\nPrice: Pending price from Dante\nNotes: DELIVERED NOV/2"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "LOAFERS MOCSITTCH",
+   "lineBuilder": "Bubba",
+   "photo": "dante-44.png",
+   "subitems": {
+    "5": {
+     "description": "Hunting silky fleshout- any color"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Hunting silky fleshout- any color"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 44).\nStatus (report): Protos Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped 10/14\nPrice: Pending price from Dante\nNotes: TRACKING"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "PENNY LOAFER",
+   "lineBuilder": "Bubba",
+   "photo": "dante-45.png",
+   "subitems": {
+    "5": {
+     "description": "Chippewa nougat - Bretco"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Chippewa nougat - Bretco"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 45).\nStatus (report): Protos Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped 10/14\nPrice: Pending price from Dante\nNotes: https://www.fedex.com/fedextrack/?trknbr=878661126835&trkqual=2461328000~878661126835~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "CLOG",
+   "lineBuilder": "Bubba",
+   "photo": "dante-46.png",
+   "subitems": {
+    "5": {
+     "description": "Hunting silky fleshout- any color"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Hunting silky fleshout- any color"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 46).\nStatus (report): Protos Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped 10/14\nPrice: Pending price from Dante\nNotes: DELIVERED OCT 16"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "BLUDSTONE",
+   "lineBuilder": "Bubba",
+   "photo": "dante-47.png",
+   "subitems": {
+    "5": {
+     "description": "Chippewa nougat - Bretco"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Chippewa nougat - Bretco"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 47).\nStatus (report): Protos Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped 10/14\nPrice: Pending price from Dante"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "WCHEL-01",
+   "lineBuilder": "Bubba",
+   "photo": "dante-48.png",
+   "subitems": {
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 48).\nStatus (report): Protos Shipped & Delivered\nPrototype qty / size: 1 · 7B\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped Oct/26\nPrice: Pending price from Dante\nNotes: TRACKING"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "WDES-01",
+   "lineBuilder": "Bubba",
+   "photo": "dante-49.png",
+   "subitems": {
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 49).\nStatus (report): Protos Shipped & Delivered\nPrototype qty / size: 1 · 7B\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped Oct/26\nPrice: Pending price from Dante\nNotes: https://www.fedex.com/fedextrack/?trknbr=879237866975&trkqual=2461340000~879237866975~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "WDERB-01",
+   "lineBuilder": "Bubba",
+   "photo": "dante-50.png",
+   "subitems": {
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 50).\nStatus (report): Protos Shipped & Delivered\nPrototype qty / size: 1 · 7B\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped Oct/26\nPrice: Pending price from Dante\nNotes: DELIVERED OCT 10"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "WLOAF-01",
+   "lineBuilder": "Bubba",
+   "photo": "dante-51.png",
+   "subitems": {
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 51).\nStatus (report): Protos Shipped & Delivered\nPrototype qty / size: 1 · 7B\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped OCt/29\nPrice: Pending price from Dante"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "ML-01",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-52.png",
+   "subitems": {
+    "5": {
+     "description": "Lady hawk cognac-Curtiembres"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 74.24
+    },
+    "10": {
+     "description": "Lady hawk cognac-Curtiembres"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 52).\nStatus (report): Protos Shipped & Delivered\nDesigner (report): SHELBI/GERARDO\nPrototype qty / size: 1 · 7B\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped 10/14\nNotes: TRACKING"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "MJ-01",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-53.png",
+   "subitems": {
+    "5": {
+     "description": "Lady hawk cognac-Curtiembres"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 77.36
+    },
+    "10": {
+     "description": "Lady hawk cognac-Curtiembres"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 53).\nStatus (report): Protos Shipped & Delivered\nDesigner (report): SHELBI/GERARDO\nPrototype qty / size: 1 · 7B\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped 10/14\nNotes: https://www.fedex.com/fedextrack/?trknbr=878661126835&trkqual=2461328000~878661126835~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "HB9-01",
+   "lineBuilder": "Shelbi",
+   "photo": "dante-54.png",
+   "subitems": {
+    "5": {
+     "description": "Lady hawk cognac-Curtiembres"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 84.61
+    },
+    "10": {
+     "description": "Lady hawk cognac-Curtiembres"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 54).\nStatus (report): Protos Shipped & Delivered\nDesigner (report): SHELBI/GERARDO\nPrototype qty / size: 1 · 7B\nPrototype ETD: 1st pullover finished jul/24\nPrototype comments: Shipped 10/14\nNotes: DELIVERED OCT 16"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "1879AQHA-1",
+   "lineBuilder": "Paul",
+   "photo": "dante-55.png",
+   "subitems": {
+    "4": {
+     "description": "Black Reset / Pandora - LeFarc"
+    },
+    "5": {
+     "description": "Crazy Eagle Bronce - LeFarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Crazy Eagle Bronce - LeFarc"
+    },
+    "11": {
+     "description": "Black Reset / Pandora - LeFarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 55).\nStatus (report): Prototypes Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: shipped nov/5\nPrototype comments: Shipped Nov 5\nPrice: Pending price from Dante\nNotes: TRACKING"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "1879AQHA-2",
+   "lineBuilder": "Paul",
+   "photo": "dante-56.png",
+   "subitems": {
+    "4": {
+     "description": "Rhino Loco Blue Sky - LeFarc"
+    },
+    "5": {
+     "description": "Dandelion Capite Black - LeFarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Dandelion Capite Black - LeFarc"
+    },
+    "11": {
+     "description": "Rhino Loco Blue Sky - LeFarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 56).\nStatus (report): Prototypes Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: shipped nov/5\nPrototype comments: Shipped Nov 5\nPrice: Pending price from Dante\nNotes: https://www.fedex.com/fedextrack/?trknbr=879785822180&trkqual=2461350000~879785822180~FX"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "1879AQHA-3",
+   "lineBuilder": "Paul",
+   "photo": "dante-57.png",
+   "subitems": {
+    "4": {
+     "description": "Reset Pandora Olive - LeFarc"
+    },
+    "5": {
+     "description": "Horizon Eagle Tangerine - LeFarc"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Horizon Eagle Tangerine - LeFarc"
+    },
+    "11": {
+     "description": "Reset Pandora Olive - LeFarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 57).\nStatus (report): Prototypes Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: shipped nov/5\nPrototype comments: Shipped Nov 5\nPrice: Pending price from Dante\nNotes: DELIVERED NOV 6"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "1879AQHA-4",
+   "lineBuilder": "Paul",
+   "photo": "dante-58.png",
+   "subitems": {
+    "4": {
+     "description": "Indian(smooth side) Snuff / Tan - Bernal"
+    },
+    "5": {
+     "description": "Indian (Rough side) Snuff / Tan - Bernal"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Indian (Rough side) Snuff / Tan - Bernal"
+    },
+    "11": {
+     "description": "Indian(smooth side) Snuff / Tan - Bernal"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 58).\nStatus (report): Prototypes Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: shipped nov/5\nPrototype comments: Shipped Nov 5\nPrice: Pending price from Dante"
+  },
+  {
+   "factory": "Dante",
+   "pdNumber": "1879AQHA-5",
+   "lineBuilder": "Paul",
+   "photo": "dante-59.png",
+   "subitems": {
+    "4": {
+     "description": "Rhino Loco Cornsilk - LeFarc"
+    },
+    "5": {
+     "description": "Sogano Siggaro (roughout) - Concurmex"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "CALCULATING"
+    },
+    "10": {
+     "description": "Sogano Siggaro (roughout) - Concurmex"
+    },
+    "11": {
+     "description": "Rhino Loco Cornsilk - LeFarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Dante tab, row 59).\nStatus (report): Prototypes Shipped & Delivered\nPrototype qty / size: 1 · 9D\nPrototype ETD: shipped nov/5\nPrototype comments: Shipped Nov 5\nPrice: Pending price from Dante"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "SY5432",
+   "lineBuilder": "Shane",
+   "photo": "coban-3.png",
+   "subitems": {
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 45.68
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-05-20",
+     "confDate": "2026-07-06"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.5,
+     "reqDate": "2026-05-20",
+     "confDate": "2026-07-06"
+    },
+    "25": {
+     "status": "REQUESTED",
+     "confDate": "2026-07-06"
+    },
+    "26": {
+     "status": "SENT",
+     "reqDate": "2026-05-20",
+     "confDate": "2026-07-06"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 3).\nSample#: BLUNT2.0-A / 06-1162B\nStatus (report): Gobys/SS requested\nStyle: 6\" LACER / MOC / SOFT TOE / WP\nCobán's code: Dakar Café PGF-12 / 1.6-1.8\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped Feb/2\n2nd prototype: 2026-04-10\nPrice comments: Updated price sent Jul/2\nGo Bys qty / ETD / due (USA): 4.5 · 2026-07-06 · 2026-07-15\nSales Samples qty / ETD / due (USA): 18 · 2026-07-06 · 2026-07-15\nGo Bys & SS comments: Shipped Jul/7\nSpecs: Sent sep/9\nFit samples qty / sizes / ETD / due: 2 · 10-5D, 11EE · 2026-07-06 · 2026-07-15\nFit samples comments: 3rd round in process ETD 28/sep\nLab test samples qty / sizes / ETD / due: 2 · 9D · 2026-07-06 · 2026-07-15\nLab test samples comments: Shipped Jul/7"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "SY5433",
+   "lineBuilder": "Shane",
+   "photo": "coban-4.png",
+   "subitems": {
+    "6": {
+     "status": "NA"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 46.68
+    },
+    "13": {
+     "status": "IN_PROCESS",
+     "pairs": 18.0,
+     "reqDate": "2026-08-07",
+     "confDate": "2026-09-28"
+    },
+    "14": {
+     "status": "IN_PROCESS",
+     "pairs": 4.5,
+     "reqDate": "2026-08-07",
+     "confDate": "2026-09-28"
+    },
+    "26": {
+     "status": "REQUESTED",
+     "reqDate": "2026-08-07"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 4).\nSample#: BLUNT2.0-A / 06-1162B\nStatus (report): Gobys/SS requested\nStyle: 6\" LACER / MOC / STEEL TOE / WP\nCobán's code: Dakar Café PGF-12 / 1.6-1.8\nPrice comments: Price sent sep/4\nGo Bys qty / ETD / due (USA): 4.5 · 2026-09-28 · 2026-10-19\nSales Samples qty / ETD / due (USA): 18 · 2026-09-28 · 2026-10-19\nSpecs: Sent sep/9\nFit samples qty / sizes / ETD / due: 10-5D, 11EE\nFit samples comments: 3rd round in process ETD 28/sep\nLab test samples qty / sizes / ETD / due: 3 · 9D · 1900-01-19"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "SY5435",
+   "lineBuilder": "Shane",
+   "photo": "coban-5.png",
+   "subitems": {
+    "5": {
+     "description": "Graso pull-up tobaco"
+    },
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 46.68
+    },
+    "10": {
+     "description": "Graso pull-up tobaco"
+    },
+    "13": {
+     "status": "SENT",
+     "pairs": 18.0,
+     "reqDate": "2026-05-20",
+     "confDate": "2026-07-06"
+    },
+    "14": {
+     "status": "SENT",
+     "pairs": 4.5,
+     "reqDate": "2026-05-20",
+     "confDate": "2026-07-06"
+    },
+    "25": {
+     "status": "REQUESTED",
+     "confDate": "2026-07-06"
+    },
+    "26": {
+     "status": "SENT",
+     "reqDate": "2026-05-20",
+     "confDate": "2026-07-06"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 5).\nSample#: BLUNT2.0-B / 06-1162E\nStatus (report): Gobys/SS requested\nStyle: 6\" LACER / MOC / STEEL  TOE / WP\nCobán's code: PPHT-12\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped Apr/6\nPrice comments: Updated price sent Jul/2\nGo Bys qty / ETD / due (USA): 4.5 · 2026-07-06 · 2026-07-15\nSales Samples qty / ETD / due (USA): 18 · 2026-07-06 · 2026-07-15\nGo Bys & SS comments: Shipped Jul/7\nSpecs: Sent sep/9\nFit samples qty / sizes / ETD / due: 2 · 10-5D, 11EE · 2026-07-06 · 2026-07-15\nFit samples comments: 3rd round in process ETD 28/sep\nLab test samples qty / sizes / ETD / due: 3 · 9D · 2026-07-06 · 2026-07-15\nLab test samples comments: Shipped Jul/7"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "CREPEW-1",
+   "lineBuilder": "Gerardo",
+   "photo": "coban-6.png",
+   "subitems": {
+    "6": {
+     "status": "APPROVED"
+    },
+    "7": {
+     "status": "SENT",
+     "price": 50.68
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 6).\nStatus (report): Shipped\nStyle: 11\" Pull-on stitched / Square Soft toe / NWP / White midsole / Crepe outsole\nMidsole: J124\nPrototype qty / size: 1 · 9D\nPrototype ETD: Shipped Jun/9\nPrototype comments: Sample shipped\n2nd prototype: 2026-09-07\nPrice comments: Price sent Jun/23"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "3133",
+   "lineBuilder": "Gerardo",
+   "photo": "coban-7.png",
+   "subitems": {
+    "5": {
+     "description": "As reference"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-10-22"
+    },
+    "10": {
+     "description": "As reference"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 7).\nSample#: ROPER-1\nStatus (report): Pullover in process\nDesigner (report): TBD\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-10-22\nPrototype comments: Delivered oct/21"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "ROP01",
+   "lineBuilder": "Norma",
+   "photo": "coban-8.png",
+   "subitems": {
+    "5": {
+     "description": "Dark brown cow - Coban"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-23"
+    },
+    "10": {
+     "description": "Dark brown cow - Coban"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 8).\nStatus (report): Protoypes requested\nStyle: Men's Pull on roper\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-23\nPrototype comments: Leather ETA nov/13"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "ROP02",
+   "lineBuilder": "Norma",
+   "photo": "coban-9.png",
+   "subitems": {
+    "5": {
+     "description": "Miel cow - Coban"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-23"
+    },
+    "10": {
+     "description": "Miel cow - Coban"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 9).\nStatus (report): Protoypes requested\nStyle: Men's Pull on roper\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-23\nPrototype comments: Leather ETA nov/13"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "ROP03",
+   "lineBuilder": "Norma",
+   "photo": "coban-10.png",
+   "subitems": {
+    "5": {
+     "description": "Deep Cognac cow -Coban"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-23"
+    },
+    "10": {
+     "description": "Deep Cognac cow -Coban"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 10).\nStatus (report): Protoypes requested\nStyle: Men's Pull on roper\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-23\nPrototype comments: Leather ETA nov/13"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "RP501",
+   "lineBuilder": "Gerardo",
+   "photo": "coban-11.png",
+   "subitems": {
+    "5": {
+     "description": "As reference"
+    },
+    "6": {
+     "status": "APPROVED",
+     "confDate": "2026-10-22"
+    },
+    "10": {
+     "description": "As reference"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 11).\nSample#: LACER-1\nStatus (report): Pullover in process\nDesigner (report): TBD\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-10-22\nPrototype comments: Delivered oct/21"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "LACE01",
+   "lineBuilder": "Norma",
+   "photo": "coban-12.png",
+   "subitems": {
+    "5": {
+     "description": "Dark brown cow - Coban"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-23"
+    },
+    "10": {
+     "description": "Dark brown cow - Coban"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 12).\nStatus (report): Protoypes requested\nStyle: Men's Pull on roper\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-23\nPrototype comments: Leather ETA nov/13"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "LACE02",
+   "lineBuilder": "Norma",
+   "photo": "coban-13.png",
+   "subitems": {
+    "5": {
+     "description": "Miel cow - Coban"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-23"
+    },
+    "10": {
+     "description": "Miel cow - Coban"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 13).\nStatus (report): Protoypes requested\nStyle: Men's Pull on roper\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-23\nPrototype comments: Leather ETA nov/13"
+  },
+  {
+   "factory": "Cobán",
+   "pdNumber": "LACE03",
+   "lineBuilder": "Norma",
+   "photo": "coban-14.png",
+   "subitems": {
+    "5": {
+     "description": "Deep Cognac cow -Coban"
+    },
+    "6": {
+     "status": "IN_PROGRESS",
+     "confDate": "2026-11-23"
+    },
+    "10": {
+     "description": "Deep Cognac cow -Coban"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Cobán tab, row 14).\nStatus (report): Protoypes requested\nStyle: Men's Pull on roper\nPrototype qty / size: 1 · 9D\nPrototype ETD: 2026-11-23\nPrototype comments: Leather ETA nov/13"
+  },
+  {
+   "factory": "Perugia",
+   "pdNumber": "RN-02-PER",
+   "lineBuilder": "Paul",
+   "photo": "perugia-3.png",
+   "subitems": {
+    "4": {
+     "description": "Potro loco ink grey-Lefarc"
+    },
+    "5": {
+     "description": "Boar Black-Krom"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Boar Black-Krom"
+    },
+    "11": {
+     "description": "Potro loco ink grey-Lefarc"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Perugia tab, row 3).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D"
+  },
+  {
+   "factory": "Perugia",
+   "pdNumber": "RN-05-PER",
+   "lineBuilder": "Paul",
+   "photo": "perugia-4.png",
+   "subitems": {
+    "4": {
+     "description": "Madrid café-Curtiembres"
+    },
+    "5": {
+     "description": "Crazy TDY black - Lefarc"
+    },
+    "6": {
+     "status": "IN_PROGRESS"
+    },
+    "10": {
+     "description": "Crazy TDY black - Lefarc"
+    },
+    "11": {
+     "description": "Madrid café-Curtiembres"
+    }
+   },
+   "discussion": "Imported from PD Latam report 11.20.26 (Perugia tab, row 4).\nStatus (report): Protos requested\nPrototype qty / size: 1 · 9D"
+  }
+ ]
+}

@@ -104,7 +104,7 @@ model Subitem {
   date           DateTime? @db.Date
   price          Decimal?  @db.Decimal(10, 2)
   targetPrice    Decimal?  @db.Decimal(10, 2)
-  pairs          Int?
+  pairs          Decimal?  @db.Decimal(8, 1)
   trackingNumber String?
   description    String?   @db.VarChar(40)
   photo          String?

@@ -5,12 +5,13 @@
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",
-    "vercel-build": "prisma generate && prisma migrate deploy && npm run db:seed && next build",
+    "vercel-build": "prisma generate && prisma migrate deploy && npm run db:seed && npm run db:import && next build",
     "postinstall": "prisma generate",
     "db:migrate": "prisma migrate deploy",
     "db:seed": "tsx --env-file-if-exists=.env prisma/seed.ts",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:import": "tsx --env-file-if-exists=.env prisma/import-pd-latam.ts"
   },
   "dependencies": {
     "@prisma/client": "^6.19.3",

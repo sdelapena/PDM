@@ -104,10 +104,12 @@ export const PATCH = handler(async (req, ctx: RouteContext<"/api/subitems/[id]">
   if ("pairs" in b) {
     if (!step.fields.includes("pairs")) throw new HttpError(400, `${step.name} doesn't have pairs.`);
     const next = b.pairs === null || b.pairs === "" ? null : Number(b.pairs);
-    if (next !== null && (!Number.isInteger(next) || next < 0 || next > 1_000_000)) throw new HttpError(400, "Enter a valid number of pairs.");
-    if (next !== sub.pairs) {
+    // Half pairs are allowed (e.g. 4.5).
+    if (next !== null && (!Number.isInteger(next * 2) || next < 0 || next > 1_000_000)) throw new HttpError(400, "Enter a valid number of pairs (whole or half).");
+    const old = sub.pairs === null ? null : Number(sub.pairs);
+    if (next !== old) {
       data.pairs = next;
-      logs.push({ text: `${title}: pairs → ${next ?? "—"}`, field: "pairs", oldValue: String(sub.pairs ?? ""), newValue: String(next ?? ""), mergeKey: `${id}|pairs` });
+      logs.push({ text: `${title}: pairs → ${next ?? "—"}`, field: "pairs", oldValue: String(old ?? ""), newValue: String(next ?? ""), mergeKey: `${id}|pairs` });
     }
   }
 

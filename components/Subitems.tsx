@@ -154,7 +154,7 @@ function Row({ sub, rounds, p }: { sub: Sub; rounds: number; p: Props }) {
         {step.fields.includes("pairs") ? (
           <label className="flabel">
             Pairs
-            <CommitInput className="fld" style={{ width: 64, fontVariantNumeric: "tabular-nums" }} type="number" min={0} step={1} inputMode="numeric" disabled={locked} value={sub.pairs === null ? "" : String(sub.pairs)} placeholder="0" onCommit={(v) => patch({ pairs: v.trim() === "" ? null : Number(v) })} />
+            <CommitInput className="fld" style={{ width: 64, fontVariantNumeric: "tabular-nums" }} type="number" min={0} step={0.5} inputMode="decimal" disabled={locked} value={sub.pairs === null ? "" : String(sub.pairs)} placeholder="0" onCommit={(v) => patch({ pairs: v.trim() === "" ? null : Number(v) })} />
           </label>
         ) : null}
         {step.fields.includes("tracking") ? (

@@ -1,5 +1,5 @@
 // Calculated statuses (spec section 6). Pure functions shared by server and client.
-import { COMPLETE, OPEN, REJECTED, SECTIONS, STEP_BY_NO, STEPS } from "./catalog";
+import { COMPLETE, NOT_STARTED, OPEN, REJECTED, SECTIONS, STEP_BY_NO, STEPS } from "./catalog";
 
 export interface SubLike {
   stepNo: number;
@@ -51,10 +51,10 @@ export function addDays(iso: string, n: number): string {
   return d.toISOString().slice(0, 10);
 }
 
-/** Target Price is automatic: Delivered as soon as it has a value. */
+/** Target Price is automatic: Defined as soon as it has a value. */
 export function effectiveStatus(sub: SubLike): string {
   if (STEP_BY_NO[sub.stepNo]?.auto === "targetPrice") {
-    return sub.targetPrice !== null && sub.targetPrice !== undefined && sub.targetPrice !== "" ? "DELIVERED" : "NOT_STARTED";
+    return sub.targetPrice !== null && sub.targetPrice !== undefined && sub.targetPrice !== "" ? "DEFINED" : "TARGET_PENDING";
   }
   return sub.status;
 }
@@ -100,7 +100,7 @@ export function sectionStates(subs: SubLike[], today: string): { state: SectionS
     let state: SectionState;
     if (done === total) state = "COMPLETE";
     else if (cur.some((x) => hasAlert(x, true, today))) state = "ALERT";
-    else if (cur.some((x) => !["NOT_STARTED", "NOT_DELIVERED"].includes(effectiveStatus(x)))) state = "IN_PROGRESS";
+    else if (cur.some((x) => !NOT_STARTED.has(effectiveStatus(x)))) state = "IN_PROGRESS";
     else state = "NOT_STARTED";
     return { state, done, total };
   });

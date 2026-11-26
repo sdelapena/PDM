@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
 import { api } from "./ui";
 
 export interface ViewItem {
@@ -9,6 +9,56 @@ export interface ViewItem {
   checked?: boolean;
   role: "menuitem" | "menuitemcheckbox" | "menuitemradio";
   onClick: () => void;
+}
+
+function useDismiss(open: boolean, close: () => void, ref: RefObject<HTMLDivElement | null>) {
+  useEffect(() => {
+    if (!open) return;
+    const away = (e: MouseEvent) => ref.current && !ref.current.contains(e.target as Node) && close();
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && close();
+    document.addEventListener("mousedown", away);
+    document.addEventListener("keydown", esc);
+    return () => {
+      document.removeEventListener("mousedown", away);
+      document.removeEventListener("keydown", esc);
+    };
+  }, [open, close, ref]);
+}
+
+function ViewMenu({ items }: { items: ViewItem[] }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  const close = () => setOpen(false);
+  useDismiss(open, close, ref);
+  return (
+    <div ref={ref} style={{ position: "relative" }}>
+      <button className="tbtn btn-secondary" style={{ display: "inline-flex", alignItems: "center", gap: 8 }} onClick={() => setOpen(!open)} aria-expanded={open} aria-haspopup="true">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M1.5 8s2.5-4.5 6.5-4.5S14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8z" fill="none" stroke="#1c2033" strokeWidth="1.5" strokeLinejoin="round" />
+          <circle cx="8" cy="8" r="2" fill="none" stroke="#1c2033" strokeWidth="1.5" />
+        </svg>
+        View
+      </button>
+      {open ? (
+        <div role="menu" className="menu" style={{ position: "absolute", right: 0, top: 52 }}>
+          {items.map((v) => (
+            <button
+              key={v.label}
+              role={v.role}
+              aria-checked={v.role === "menuitem" ? undefined : !!v.checked}
+              className="menuitem"
+              onClick={() => {
+                if (v.role === "menuitem") close();
+                v.onClick();
+              }}
+            >
+              {(v.checked ? "✓ " : "") + v.label}
+            </button>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  );
 }
 
 export function Shell({
@@ -30,18 +80,8 @@ export function Shell({
 }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (!open) return;
-    const away = (e: MouseEvent) => ref.current && !ref.current.contains(e.target as Node) && setOpen(false);
-    const esc = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
-    document.addEventListener("mousedown", away);
-    document.addEventListener("keydown", esc);
-    return () => {
-      document.removeEventListener("mousedown", away);
-      document.removeEventListener("keydown", esc);
-    };
-  }, [open]);
+  const close = () => setOpen(false);
+  useDismiss(open, close, ref);
 
   async function signOut() {
     await api("/api/auth/logout", { method: "POST" }).catch(() => {});
@@ -49,10 +89,6 @@ export function Shell({
     // eslint-disable-next-line @next/next/no-location-assign-relative-destination
     window.location.href = "/login";
   }
-  const item = (fn: () => void) => () => {
-    setOpen(false);
-    fn();
-  };
 
   return (
     <div className="page">
@@ -70,6 +106,7 @@ export function Shell({
               + Add style
             </button>
           ) : null}
+          {viewItems ? <ViewMenu items={viewItems} /> : null}
           <div ref={ref} style={{ position: "relative" }}>
             <button className="tbtn btn-secondary" style={{ display: "inline-flex", alignItems: "center", gap: 8 }} onClick={() => setOpen(!open)} aria-expanded={open} aria-haspopup="true">
               <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
@@ -80,20 +117,9 @@ export function Shell({
             {open ? (
               <div role="menu" className="menu" style={{ position: "absolute", right: 0, top: 52 }}>
                 {showHome ? (
-                  <Link role="menuitem" className="menuitem" style={{ textDecoration: "none" }} href="/" onClick={() => setOpen(false)}>
+                  <Link role="menuitem" className="menuitem" style={{ textDecoration: "none" }} href="/" onClick={close}>
                     Home
                   </Link>
-                ) : null}
-                {viewItems ? (
-                  <>
-                    <div className="menusep" />
-                    <div className="menuhead">View</div>
-                    {viewItems.map((v) => (
-                      <button key={v.label} role={v.role} aria-checked={v.role === "menuitem" ? undefined : !!v.checked} className="menuitem" onClick={v.role === "menuitem" ? item(v.onClick) : v.onClick}>
-                        {(v.checked ? "✓ " : "") + v.label}
-                      </button>
-                    ))}
-                  </>
                 ) : null}
                 {admin ? (
                   <>
@@ -104,7 +130,7 @@ export function Shell({
                       ["T1 Management", "/management/t1"],
                       ["T2 Management", "/management/t2"],
                     ].map(([label, href]) => (
-                      <Link key={href} role="menuitem" className="menuitem" style={{ textDecoration: "none" }} href={href} onClick={() => setOpen(false)}>
+                      <Link key={href} role="menuitem" className="menuitem" style={{ textDecoration: "none" }} href={href} onClick={close}>
                         {label}
                       </Link>
                     ))}

@@ -39,6 +39,7 @@ model User {
   subscriptions NotificationSubscription[]
   history       HistoryEntry[]
   tokens        PasswordToken[]
+  discussionReads DiscussionRead[]
 }
 
 model PasswordToken {
@@ -85,6 +86,7 @@ model Style {
   messages      DiscussionMessage[]
   subscriptions NotificationSubscription[]
   history       HistoryEntry[]
+  discussionReads DiscussionRead[]
 
   @@index([t1CompanyId])
 }
@@ -124,6 +126,17 @@ model DiscussionMessage {
   createdAt DateTime @default(now())
 
   @@index([styleId])
+}
+
+/// When each user last opened a style's discussion; newer messages from others count as unread.
+model DiscussionRead {
+  styleId    String
+  style      Style    @relation(fields: [styleId], references: [id], onDelete: Cascade)
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lastReadAt DateTime
+
+  @@id([styleId, userId])
 }
 
 model NotificationSubscription {

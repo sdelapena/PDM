@@ -66,6 +66,7 @@ async function main() {
       });
       for (const [no, code] of Object.entries(m.steps as Record<string, string>)) {
         const step = STEP_BY_NO[+no];
+        if (step.auto) continue;
         await tx.subitem.update({ where: { styleId_stepNo_round: { styleId, stepNo: step.no, round: 1 } }, data: { status: mapStatus(step, code) } });
       }
       // The monday.com price column is kept as the Final Price value.

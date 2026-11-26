@@ -96,6 +96,7 @@ export const PATCH = handler(async (req, ctx: RouteContext<"/api/subitems/[id]">
     const old = sub[key] ? Number(sub[key]) : null;
     if (next !== old) {
       data[key] = next;
+      if (key === "targetPrice") data.status = next === null ? "TARGET_PENDING" : "DEFINED";
       const label = key === "price" ? "price" : "target price";
       logs.push({ text: `${title}: ${label} → ${fmtMoney(next)}`, field: key, oldValue: fmtMoney(old), newValue: fmtMoney(next), mergeKey: `${id}|${key}` });
     }

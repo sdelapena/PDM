@@ -16,7 +16,11 @@ export type Status =
   | "UPLOADED"
   | "PENDING"
   | "REJECTED_MX"
-  | "REJECTED_USA";
+  | "REJECTED_USA"
+  | "FINISHED"
+  | "SHIPPED"
+  | "TARGET_PENDING"
+  | "DEFINED";
 
 export const STATUS_LABEL: Record<Status, string> = {
   NOT_STARTED: "Not Started",
@@ -35,9 +39,15 @@ export const STATUS_LABEL: Record<Status, string> = {
   PENDING: "Pending",
   REJECTED_MX: "Rejected MX",
   REJECTED_USA: "Rejected USA",
+  FINISHED: "Finished",
+  SHIPPED: "Shipped",
+  TARGET_PENDING: "Pending",
+  DEFINED: "Defined",
 };
 
-export const COMPLETE: ReadonlySet<string> = new Set(["APPROVED", "DELIVERED", "RECEIVED", "UPLOADED", "NA"]);
+export const COMPLETE: ReadonlySet<string> = new Set(["APPROVED", "DELIVERED", "RECEIVED", "UPLOADED", "NA", "DEFINED"]);
+/** Statuses that mean the step hasn't started: no alert and no "in progress" on the progress bar. */
+export const NOT_STARTED: ReadonlySet<string> = new Set(["NOT_STARTED", "NOT_DELIVERED", "TARGET_PENDING"]);
 export const REJECTED: ReadonlySet<string> = new Set(["REJECTED", "REJECTED_MX", "REJECTED_USA"]);
 export const OPEN: ReadonlySet<string> = new Set([
   "PENDING",
@@ -49,6 +59,8 @@ export const OPEN: ReadonlySet<string> = new Set([
   "REJECTED",
   "REJECTED_MX",
   "REJECTED_USA",
+  "FINISHED",
+  "SHIPPED",
 ]);
 
 export type DateMode = "RCR" | "DATE" | "NONE";
@@ -101,11 +113,11 @@ function s(
 
 export const STEPS: Step[] = [
   s(1, 0, "Project Brief", BRIEF, "DATE", [], "Sebastián"),
-  s(2, 0, "Target Price", ["NOT_STARTED", "DELIVERED"], "NONE", ["targetPrice"], "Paul", { auto: "targetPrice" }),
+  s(2, 0, "Target Price", ["TARGET_PENDING", "DEFINED"], "NONE", ["targetPrice"], "Paul", { auto: "targetPrice" }),
   s(3, 0, "Proto Specs", BRIEF, "DATE", [], "Sebastián"),
   s(4, 0, "Leather Shaft", LEATHER, "RCR", ["leather"], null, { autoDates: true }),
   s(5, 0, "Leather Vamp", LEATHER, "RCR", ["leather"], null, { autoDates: true }),
-  s(6, 0, "Proto", ["NOT_STARTED", "IN_PROGRESS", "APPROVED", "NA"], "RCR", ["tracking"], "F"),
+  s(6, 0, "Proto", ["NOT_STARTED", "IN_PROGRESS", "FINISHED", "SHIPPED", "APPROVED", "NA"], "RCR", ["tracking"], "F"),
   s(7, 0, "Proto Price", PRICE, "NONE", ["price"], "F"),
   s(8, 0, "Photo", PHOTO, "NONE", ["photo"], "Edna", { auto: "photo" }),
 
@@ -168,12 +180,18 @@ const P_NA: Pill = { bg: "#f1f2f5", fg: "#4f5465" };
 const P_REJ: Pill = { bg: "#fbd5d7", fg: "#8a1621" };
 const P_REJ_USA: Pill = { bg: "#f3b9be", fg: "#6e0f19" };
 const P_SENT: Pill = { bg: "#d3eef1", fg: "#0b4a52" };
+const P_FINISHED: Pill = { bg: "#e7e0f7", fg: "#46297f" };
 
 export function statusPill(status: string, step?: Step): Pill {
   switch (status) {
     case "NOT_STARTED":
     case "NOT_DELIVERED":
+    case "TARGET_PENDING":
       return P_NONE;
+    case "FINISHED":
+      return P_FINISHED;
+    case "SHIPPED":
+      return P_SENT;
     case "PENDING":
     case "REQUESTED":
     case "CALCULATING":
@@ -187,6 +205,7 @@ export function statusPill(status: string, step?: Step): Pill {
     case "DELIVERED":
     case "RECEIVED":
     case "UPLOADED":
+    case "DEFINED":
       return P_DONE;
     case "NA":
       return P_NA;

@@ -341,6 +341,8 @@ export function Legend({ onClose }: { onClose: () => void }) {
           <div className="lg"><span className="lgt">Project Brief</span><LegendPills list={["NOT_DELIVERED", "DELIVERED"]} /><span style={note}>Project Brief, Proto Specs, Specs and Packing Definition</span></div>
           <div className="lg"><span className="lgt">Leather steps</span><LegendPills list={["NOT_STARTED", "REQUESTED", "REJECTED", "RECEIVED"]} /><span style={note}>Leather Shaft, Leather Vamp and Material 3. Requested fills REQ with today and CONF with today + 28 days.</span></div>
           <div className="lg"><span className="lgt">Sample steps</span><LegendPills list={["NOT_STARTED", "REQUESTED", "IN_PROCESS", "SENT", "REJECTED_MX", "REJECTED_USA", "APPROVED"]} /><span style={note}>Sales, Go By, Fit, Lab Samples and Pilot Run. A rejected Fit or Lab sample opens a new round.</span></div>
+          <div className="lg"><span className="lgt">Proto</span><LegendPills list={["NOT_STARTED", "IN_PROGRESS", "FINISHED", "SHIPPED", "APPROVED", "NA"]} /><span style={note}>Finished and Shipped stay open until the proto is Approved</span></div>
+          <div className="lg"><span className="lgt">Target Price</span><LegendPills list={["TARGET_PENDING", "DEFINED"]} /><span style={note}>Set automatically when a target price is written</span></div>
           <div className="lg"><span className="lgt">Photo</span><LegendPills list={["NOT_STARTED", "UPLOADED"]} /><span style={note}>Set automatically when the photo is uploaded</span></div>
           <div className="lg">
             <span className="lgt">Progress</span>

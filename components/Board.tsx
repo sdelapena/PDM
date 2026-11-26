@@ -7,6 +7,7 @@ import type { StyleDTO } from "@/lib/styles";
 import { DiscussionPanel, HistoryPanel, Legend, NotificationsPanel, StyleForm, type UserLite } from "./Panels";
 import { Shell, type ViewItem } from "./Shell";
 import { Subitems, type SubPatch } from "./Subitems";
+import { commitmentsFor, T2Commitments } from "./T2Commitments";
 import { api, ConfirmDialog, pillStyle, Toast } from "./ui";
 
 interface BoardData {
@@ -14,6 +15,8 @@ interface BoardData {
   perms: { admin: boolean; edit: boolean; manageStyles: boolean };
   factories: { id: string; name: string }[];
   users: UserLite[];
+  t2Companies: { id: string; name: string }[];
+  unread: Record<string, number>;
   styles: StyleDTO[];
 }
 
@@ -30,6 +33,7 @@ export function Board() {
   const [loadError, setLoadError] = useState("");
   const [tab, setTab] = useState("ALL");
   const [open, setOpen] = useState<Set<string>>(new Set());
+  const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(new Set());
   const [hideFinalized, setHideFinalized] = useState(false);
   const [showPics, setShowPics] = useState(false);
   const [rowMenu, setRowMenu] = useState<{ id: string; right: number; top?: number; bottom?: number } | null>(null);
@@ -94,6 +98,10 @@ export function Board() {
   const onMessages = useCallback((n: number) => setCount("messages", n), [setCount]);
   const onSubscribers = useCallback((n: number) => setCount("subscribers", n), [setCount]);
   const clearToast = useCallback(() => setToast(""), []);
+  const openDiscussion = (styleId: string) => {
+    setPanel({ kind: "discussion", styleId });
+    setData((d) => d && (d.unread[styleId] ? { ...d, unread: { ...d.unread, [styleId]: 0 } } : d));
+  };
 
   const view = useMemo(() => {
     if (!data) return null;
@@ -119,7 +127,9 @@ export function Board() {
   const { me, perms, factories } = data;
   // T1 users only get their own factory tab.
   const single = me.type === "T1";
-  const activeTab = single ? (factories[0]?.id ?? "") : factories.some((f) => f.id === tab) ? tab : "ALL";
+  const t2Tabs = perms.edit ? data.t2Companies.map((c) => ({ id: `T2:${c.id}`, name: c.name, rows: commitmentsFor(c.id, data.users, data.styles) })) : [];
+  const activeT2 = t2Tabs.find((t) => t.id === tab);
+  const activeTab = single ? (factories[0]?.id ?? "") : activeT2 || factories.some((f) => f.id === tab) ? tab : "ALL";
   const tabs = [...(single ? [] : [{ id: "ALL", name: "All" }]), ...factories];
   const groups = factories
     .filter((f) => activeTab === "ALL" || f.id === activeTab)
@@ -130,20 +140,47 @@ export function Board() {
       risk: view.rows.filter((r) => r.s.factoryId === f.id && r.status === "AT_RISK").length,
       rows: view.visible.filter((r) => r.s.factoryId === f.id),
     }))
-    .filter((g) => g.rows.length > 0);
+    .filter((g) => g.rows.length > 0)
+    .map((g) => {
+      // Collections in alphabetical order; styles without one go last.
+      const names = [...new Set(g.rows.map((r) => r.s.collection))].sort((a, b) => (a === "") !== (b === "") ? (a === "" ? 1 : -1) : a.localeCompare(b));
+      return {
+        ...g,
+        collections: names.map((name) => {
+          const all = view.rows.filter((r) => r.s.factoryId === g.factory.id && r.s.collection === name);
+          return { key: `${g.factory.id}|${name}`, name, total: all.length, risk: all.filter((r) => r.status === "AT_RISK").length, rows: g.rows.filter((r) => r.s.collection === name) };
+        }),
+      };
+    });
   const shown = groups.flatMap((g) => g.rows);
-  const cols = `44px ${showPics ? "66px " : ""}116px 130px 140px 176px 120px 100px 100px 90px minmax(0,1fr)`;
+  const cols = `44px ${showPics ? "66px " : ""}116px 130px 140px 176px 120px 100px 100px 112px minmax(0,1fr)`;
   const panelStyle = panelStyleId ? data.styles.find((s) => s.id === panelStyleId) : undefined;
   const confirmStyle = confirm ? data.styles.find((s) => s.id === confirm.styleId) : undefined;
   const menuStyle = rowMenu ? data.styles.find((s) => s.id === rowMenu.id) : undefined;
 
   const viewItems: ViewItem[] = [
-    { label: "Expand all", role: "menuitem", onClick: () => setOpen(new Set(shown.map((r) => r.s.id))) },
+    {
+      label: "Expand all",
+      role: "menuitem",
+      onClick: () => {
+        setCollapsedGroups(new Set());
+        setOpen(new Set(shown.map((r) => r.s.id)));
+      },
+    },
     { label: "Hide Finalized", role: "menuitemcheckbox", checked: hideFinalized, onClick: () => setHideFinalized(!hideFinalized) },
     { label: "Collapse all", role: "menuitem", onClick: () => setOpen(new Set()) },
     { label: "With picture", role: "menuitemradio", checked: showPics, onClick: () => setShowPics(true) },
     { label: "Without picture", role: "menuitemradio", checked: !showPics, onClick: () => setShowPics(false) },
   ];
+
+  function toggleGroup(key: string) {
+    setCollapsedGroups((o) => {
+      const n = new Set(o);
+      if (n.has(key)) n.delete(key);
+      else n.add(key);
+      return n;
+    });
+  }
 
   function toggle(id: string) {
     setOpen((o) => {
@@ -200,10 +237,29 @@ export function Board() {
             </button>
           );
         })}
+        {t2Tabs.length ? <span aria-hidden="true" style={{ width: 1, alignSelf: "stretch", margin: "10px 8px", background: "#dcdfe8" }} /> : null}
+        {t2Tabs.map((t) => {
+          const active = t.id === activeTab;
+          return (
+            <button key={t.id} className="tab" role="tab" aria-selected={active} onClick={() => setTab(t.id)} style={active ? { color: "#1c2033", fontWeight: 700, boxShadow: "inset 0 -3px 0 #0f8a8a" } : { color: "#4a5068", fontWeight: 500 }}>
+              <span style={{ fontSize: 11, fontWeight: 700, color: "#0f8a8a" }}>T2</span>
+              {t.name}
+              <span style={{ fontSize: 12, fontWeight: 600, padding: "2px 8px", borderRadius: 10, ...(active ? { background: "#0f8a8a", color: "#ffffff" } : { background: "#eceef3", color: "#4a5068" }) }}>{t.rows.length}</span>
+            </button>
+          );
+        })}
       </div>
 
+      {activeT2 ? (
+        <>
+          <div style={{ fontSize: 14, color: "#4a5068" }}>
+            Delivery commitments of <strong style={{ color: "#1c2033" }}>{activeT2.name}</strong>: current subitems where one of its users is Owner, soonest confirmed date first.
+          </div>
+          <T2Commitments rows={activeT2.rows} users={data.users} today={today} readOnly={!perms.edit} onPatch={(styleId, subId, patch) => patchSub(styleId, subId, patch)} />
+        </>
+      ) : (
       <div className="tablewrap">
-        <div style={{ minWidth: showPics ? 1146 : 1080 }}>
+        <div style={{ minWidth: showPics ? 1168 : 1102 }}>
           <div className="grid-row thead" style={{ gridTemplateColumns: cols }}>
             <div className="cell" />
             {showPics ? <div className="cell">Photo</div> : null}
@@ -225,7 +281,22 @@ export function Board() {
                   <span style={{ fontSize: 12, color: "#5a6075" }}>T1 · {g.total} styles · {g.risk} at risk</span>
                 </div>
               ) : null}
-              {g.rows.map(({ s, status, sections, proto, final }) => {
+              {g.collections.map((c) => {
+                const collapsed = collapsedGroups.has(c.key);
+                return (
+                <div key={c.key}>
+                  <button
+                    aria-expanded={!collapsed}
+                    onClick={() => toggleGroup(c.key)}
+                    style={{ width: "100%", border: 0, borderBottom: "1px solid #e6e8ef", background: "#f4f6fa", minHeight: 40, display: "flex", alignItems: "center", gap: 10, padding: "0 16px", cursor: "pointer", textAlign: "left" }}
+                  >
+                    <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" style={{ flex: "none", transition: "transform .15s", transform: `rotate(${collapsed ? 0 : 90}deg)` }}>
+                      <path d="M6 4l4 4-4 4" fill="none" stroke="#4a5068" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                    <span style={{ fontSize: 13, fontWeight: 700, color: c.name ? "#1c2033" : "#5a6075" }}>{c.name || "No collection"}</span>
+                    <span style={{ fontSize: 12, color: "#5a6075" }}>{c.total} styles · {c.risk} at risk</span>
+                  </button>
+                  {collapsed ? null : c.rows.map(({ s, status, sections, proto, final }) => {
                 const isOpen = open.has(s.id);
                 const ui = STYLE_STATUS_UI[status as StyleStatus];
                 const rowBg = status === "FINALIZED" ? { background: "#eef9f2" } : status === "CANCELLED" ? { background: "#c9cdd6", color: "#2a2e3b" } : {};
@@ -270,7 +341,23 @@ export function Board() {
                       <span className="cell"><span style={pillStyle(ui)}>{ui.label}</span></span>
                       <span className="cell" style={{ fontVariantNumeric: "tabular-nums" }}>{proto}</span>
                       <span className="cell" style={{ fontVariantNumeric: "tabular-nums" }}>{final}</span>
-                      <span className="cell" style={{ overflow: "visible", display: "flex", justifyContent: "center", alignItems: "center" }}>
+                      <span className="cell" style={{ overflow: "visible", display: "flex", justifyContent: "center", alignItems: "center", gap: 6 }}>
+                        <button
+                          aria-label={`Discussion for ${s.pdNumber}${data.unread[s.id] ? `, ${data.unread[s.id]} unread` : ""}`}
+                          title={`Discussion · ${s.messages} message${s.messages === 1 ? "" : "s"}`}
+                          onClick={(e) => { e.stopPropagation(); openDiscussion(s.id); }}
+                          style={{ position: "relative", display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 32, minWidth: 40, padding: "0 8px", border: "1px solid #dfe2ea", borderRadius: 6, background: "#ffffff", cursor: "pointer" }}
+                        >
+                          <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true">
+                            <rect x="1.75" y="3.25" width="12.5" height="9.5" rx="1.5" fill="none" stroke="#1c2033" strokeWidth="1.4" />
+                            <path d="M2.25 4l5.75 4.5L13.75 4" fill="none" stroke="#1c2033" strokeWidth="1.4" strokeLinejoin="round" />
+                          </svg>
+                          {data.unread[s.id] ? (
+                            <span aria-hidden="true" style={{ position: "absolute", top: -7, right: -7, minWidth: 18, height: 18, padding: "0 5px", boxSizing: "border-box", borderRadius: 9, background: "#d92d3a", color: "#ffffff", fontSize: 11, fontWeight: 700, lineHeight: "18px", textAlign: "center", border: "2px solid #ffffff" }}>
+                              {data.unread[s.id] > 9 ? "9+" : data.unread[s.id]}
+                            </span>
+                          ) : null}
+                        </button>
                         <button aria-label={`Actions for ${s.pdNumber}`} aria-haspopup="true" aria-expanded={rowMenu?.id === s.id} onMouseDown={(e) => e.stopPropagation()} onClick={(e) => openRowMenu(e, s.id)} style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 32, minWidth: 44, padding: "0 10px", border: "1px solid #dfe2ea", borderRadius: 6, background: "#ffffff", cursor: "pointer" }}>
                           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
                             <path d="M2.5 4h11M2.5 8h11M2.5 12h11" fill="none" stroke="#1c2033" strokeWidth="1.6" strokeLinecap="round" />
@@ -282,11 +369,15 @@ export function Board() {
                   </div>
                 );
               })}
+                </div>
+                );
+              })}
             </div>
           ))}
           {shown.length === 0 ? <div style={{ padding: 32, textAlign: "center", fontSize: 14, color: "#5a6075" }}>No styles match this view.</div> : null}
         </div>
       </div>
+      )}
 
       <div style={{ display: "flex" }}>
         <button className="tbtn btn-secondary" onClick={() => setLegend(true)}>Show status descriptions</button>
@@ -294,7 +385,6 @@ export function Board() {
 
       {rowMenu && menuStyle ? (
         <div ref={menuRef} role="menu" className="menu" style={{ position: "fixed", right: rowMenu.right, top: rowMenu.top, bottom: rowMenu.bottom, minWidth: 210, zIndex: 45 }}>
-          <button role="menuitem" className="menuitem" style={rowItem} onClick={menuAction(() => setPanel({ kind: "discussion", styleId: menuStyle.id }))}>Discussion{count(menuStyle.messages)}</button>
           {perms.edit ? <button role="menuitem" className="menuitem" style={rowItem} onClick={menuAction(() => setPanel({ kind: "notifications", styleId: menuStyle.id }))}>Notifications{count(menuStyle.subscribers)}</button> : null}
           <button role="menuitem" className="menuitem" style={rowItem} onClick={menuAction(() => setPanel({ kind: "history", styleId: menuStyle.id }))}>History</button>
           {perms.edit ? <button role="menuitem" className="menuitem" style={rowItem} onClick={menuAction(() => setPanel({ kind: "edit", styleId: menuStyle.id }))}>Edit</button> : null}

@@ -5,7 +5,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL5359",
+   "collection": "OPU OSTRICH 13\"",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-3.png",
    "subitems": {
     "4": {
@@ -43,7 +45,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL5372",
+   "collection": "OPU CAIMAN 13\"",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-4.png",
    "subitems": {
     "4": {
@@ -82,7 +86,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL5360",
+   "collection": "GOBYS/SS REQUESTED",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-5.png",
    "subitems": {
     "4": {
@@ -122,7 +128,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL5361",
+   "collection": "GOBYS/SS REQUESTED",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-6.png",
    "subitems": {
     "4": {
@@ -162,7 +170,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL5362",
+   "collection": "GOBYS/SS REQUESTED",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-7.png",
    "subitems": {
     "4": {
@@ -201,7 +211,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL5363",
+   "collection": "GOBYS/SS REQUESTED",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-8.png",
    "subitems": {
     "4": {
@@ -240,7 +252,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL3227L",
+   "collection": "TL 1911 Women's",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-9.png",
    "subitems": {
     "4": {
@@ -278,7 +292,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL3226L",
+   "collection": "TL 1911 Women's",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-10.png",
    "subitems": {
     "4": {
@@ -317,7 +333,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL3231L",
+   "collection": "TL 1911 Women's",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-11.png",
    "subitems": {
     "4": {
@@ -355,7 +373,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TL3232L",
+   "collection": "TL 1911 Women's",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-12.png",
    "subitems": {
     "4": {
@@ -393,7 +413,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "OPU CAIM-5",
+   "collection": "OPU CAIMAN 13\"",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-13.png",
    "subitems": {
     "4": {
@@ -403,7 +425,7 @@
      "description": "OPU Caiman Black - Zinder"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -421,7 +443,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "1911 CUTROO-1",
+   "collection": "TL 1911 KANGAROO",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-14.png",
    "subitems": {
     "4": {
@@ -449,7 +473,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "1911 CUTROO-2",
+   "collection": "TL 1911 KANGAROO",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-15.png",
    "subitems": {
     "4": {
@@ -459,7 +485,7 @@
      "description": "Burbank Kangaroo - Cooper - Lefarc"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -477,7 +503,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "1911 CUTROO-3",
+   "collection": "TL 1911 KANGAROO",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-16.png",
    "subitems": {
     "4": {
@@ -487,7 +515,7 @@
      "description": "Burbank Kangaroo - Black - Lefarc"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -505,7 +533,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "1911 CUTROO-4",
+   "collection": "TL 1911 KANGAROO",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-17.png",
    "subitems": {
     "4": {
@@ -515,7 +545,7 @@
      "description": "Fawn K Kangaroo - Chocolate - Lefarc"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -533,7 +563,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "1911 CUTROO-5",
+   "collection": "TL 1911 KANGAROO",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-18.png",
    "subitems": {
     "4": {
@@ -543,7 +575,7 @@
      "description": "Fawn K Kangaroo - Black - Lefarc"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -561,14 +593,16 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BUCKAROO",
+   "collection": "Tony Lama",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-20.png",
    "subitems": {
     "5": {
      "description": "ANY LEATHER"
     },
     "6": {
-     "status": "APPROVED",
+     "status": "SHIPPED",
      "confDate": "2026-07-07"
     },
     "10": {
@@ -580,14 +614,16 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BUCKAROO-2",
+   "collection": "Tony Lama",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-21.png",
    "subitems": {
     "5": {
      "description": "ANY LEATHER"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "10": {
      "description": "ANY LEATHER"
@@ -598,7 +634,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TLBUCK-01",
+   "collection": "TL 1911 M's Buckaroos",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-22.png",
    "subitems": {
     "4": {
@@ -608,7 +646,7 @@
      "description": "Wild soft boar grey - C. Bisonte"
     },
     "6": {
-     "status": "APPROVED",
+     "status": "SHIPPED",
      "confDate": "2026-11-06"
     },
     "10": {
@@ -623,7 +661,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TLBUCK-02",
+   "collection": "TL 1911 M's Buckaroos",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-23.png",
    "subitems": {
     "4": {
@@ -633,7 +673,7 @@
      "description": "Wild soft boar ladrillo - C. Bisonte"
     },
     "6": {
-     "status": "APPROVED",
+     "status": "SHIPPED",
      "confDate": "2026-11-06"
     },
     "10": {
@@ -648,7 +688,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TLBUCK-03",
+   "collection": "TL 1911 M's Buckaroos",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-24.png",
    "subitems": {
     "4": {
@@ -658,7 +700,7 @@
      "description": "Wild soft boar mantequilla - C. Bisonte"
     },
     "6": {
-     "status": "APPROVED",
+     "status": "SHIPPED",
      "confDate": "2026-11-06"
     },
     "10": {
@@ -673,7 +715,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TLBUCK-04",
+   "collection": "TL 1911 M's Buckaroos",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-25.png",
    "subitems": {
     "4": {
@@ -698,7 +742,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TLBUCK-05",
+   "collection": "TL 1911 M's Buckaroos",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-26.png",
    "subitems": {
     "4": {
@@ -723,7 +769,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TLBUCK-06",
+   "collection": "TL 1911 M's Buckaroos",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-27.png",
    "subitems": {
     "4": {
@@ -748,7 +796,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "TLBUCK-07",
+   "collection": "TL 1911 M's Buckaroos",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-28.png",
    "subitems": {
     "4": {
@@ -772,14 +822,16 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "CHEL-01",
+   "collection": "TL M's / chelsea wide square",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "vaqueras-29.png",
    "subitems": {
     "5": {
      "description": "Eagle"
     },
     "6": {
-     "status": "APPROVED",
+     "status": "SHIPPED",
      "confDate": "2026-03-11"
     },
     "7": {
@@ -795,7 +847,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "CHEL-02",
+   "collection": "TL M's / chelsea wide square",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-30.png",
    "subitems": {
     "5": {
@@ -814,7 +868,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BOAR-1",
+   "collection": "TL 1911 M'S UPDATES -BOAR",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-31.png",
    "subitems": {
     "4": {
@@ -838,7 +894,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BOAR-2",
+   "collection": "TL 1911 M'S UPDATES -BOAR",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-32.png",
    "subitems": {
     "4": {
@@ -862,7 +920,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BOAR-3",
+   "collection": "TL 1911 M'S UPDATES -BOAR",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-33.png",
    "subitems": {
     "4": {
@@ -886,7 +946,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BB27-1",
+   "collection": "TL 1911 M'S / BOOTBARN EXCLUSIVES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-34.png",
    "subitems": {
     "4": {
@@ -910,7 +972,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BB27-2",
+   "collection": "TL 1911 M'S / BOOTBARN EXCLUSIVES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-35.png",
    "subitems": {
     "4": {
@@ -934,7 +998,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BB27-3",
+   "collection": "TL 1911 M'S / BOOTBARN EXCLUSIVES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-36.png",
    "subitems": {
     "4": {
@@ -958,7 +1024,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BB27-4",
+   "collection": "TL 1911 M'S / BOOTBARN EXCLUSIVES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-37.png",
    "subitems": {
     "4": {
@@ -982,7 +1050,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "BB27-5",
+   "collection": "TL 1911 M'S / BOOTBARN EXCLUSIVES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-38.png",
    "subitems": {
     "4": {
@@ -1006,7 +1076,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "RN-01",
+   "collection": "TL M'S RANCHERO UPDATES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-39.png",
    "subitems": {
     "4": {
@@ -1030,7 +1102,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "RN-02",
+   "collection": "TL M'S RANCHERO UPDATES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-40.png",
    "subitems": {
     "4": {
@@ -1054,7 +1128,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "RN-03",
+   "collection": "TL M'S RANCHERO UPDATES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-41.png",
    "subitems": {
     "4": {
@@ -1078,7 +1154,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "RN-04",
+   "collection": "TL M'S RANCHERO UPDATES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-42.png",
    "subitems": {
     "4": {
@@ -1102,7 +1180,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "RN-05",
+   "collection": "TL M'S RANCHERO UPDATES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-43.png",
    "subitems": {
     "4": {
@@ -1126,7 +1206,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "RN-06",
+   "collection": "TL M'S RANCHERO UPDATES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-44.png",
    "subitems": {
     "4": {
@@ -1150,7 +1232,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "Pullover",
+   "collection": "TL M'S DERBY",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": null,
    "subitems": {
     "4": {
@@ -1174,7 +1258,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "DR-ZIP-JS",
+   "collection": "TL M'S DERBY",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": null,
    "subitems": {
     "4": {
@@ -1198,7 +1284,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "1911RO-1",
+   "collection": "TL M'S 1911 roughouts",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-47.png",
    "subitems": {
     "4": {
@@ -1222,7 +1310,9 @@
   {
    "factory": "Vaqueras",
    "pdNumber": "1911RO-2",
+   "collection": "TL M'S 1911 roughouts",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "vaqueras-48.png",
    "subitems": {
     "4": {
@@ -1246,7 +1336,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ8207",
+   "collection": "Justin / AQHA CAIMAN",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-3.png",
    "subitems": {
     "4": {
@@ -1284,7 +1376,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ8208",
+   "collection": "Justin / AQHA CAIMAN",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-4.png",
    "subitems": {
     "4": {
@@ -1322,7 +1416,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ8050",
+   "collection": "JUSTIN 1879 FQ OST",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-5.png",
    "subitems": {
     "4": {
@@ -1360,7 +1456,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ8051",
+   "collection": "JUSTIN 1879 FQ OST",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-6.png",
    "subitems": {
     "4": {
@@ -1398,7 +1496,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ7555L",
+   "collection": "Justin AQHA cow",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-7.png",
    "subitems": {
     "4": {
@@ -1436,7 +1536,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ7553L",
+   "collection": "Justin AQHA cow",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-8.png",
    "subitems": {
     "4": {
@@ -1476,7 +1578,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ7554L",
+   "collection": "Justin AQHA cow",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-9.png",
    "subitems": {
     "4": {
@@ -1514,7 +1618,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ8615L",
+   "collection": "Justin / AQHA Ostrich",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-10.png",
    "subitems": {
     "4": {
@@ -1552,7 +1658,9 @@
   {
    "factory": "Dante",
    "pdNumber": "AQ8616L",
+   "collection": "Justin / AQHA Ostrich",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-11.png",
    "subitems": {
     "4": {
@@ -1590,7 +1698,9 @@
   {
    "factory": "Dante",
    "pdNumber": "VF5811",
+   "collection": "TL W's La Vaquera Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-12.png",
    "subitems": {
     "5": {
@@ -1623,7 +1733,9 @@
   {
    "factory": "Dante",
    "pdNumber": "VF5812",
+   "collection": "TL W's La Vaquera Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "NA",
    "photo": "dante-13.png",
    "subitems": {
     "5": {
@@ -1656,7 +1768,9 @@
   {
    "factory": "Dante",
    "pdNumber": "VF5813",
+   "collection": "TL W's La Vaquera Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "NA",
    "photo": "dante-14.png",
    "subitems": {
     "5": {
@@ -1689,7 +1803,9 @@
   {
    "factory": "Dante",
    "pdNumber": "VF5875",
+   "collection": "TL W's La Vaquera Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "NA",
    "photo": "dante-15.png",
    "subitems": {
     "5": {
@@ -1722,7 +1838,9 @@
   {
    "factory": "Dante",
    "pdNumber": "VF5876",
+   "collection": "TL W's La Vaquera Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "NA",
    "photo": "dante-16.png",
    "subitems": {
     "5": {
@@ -1755,7 +1873,9 @@
   {
    "factory": "Dante",
    "pdNumber": "VF5877",
+   "collection": "TL W's La Vaquera Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-17.png",
    "subitems": {
     "5": {
@@ -1788,7 +1908,9 @@
   {
    "factory": "Dante",
    "pdNumber": "VF5818",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-19.png",
    "subitems": {
     "5": {
@@ -1823,14 +1945,16 @@
   {
    "factory": "Dante",
    "pdNumber": "FLORAL-T01",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-20.png",
    "subitems": {
     "5": {
      "description": "Texas Bermuda cow-Acmod"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -1845,7 +1969,9 @@
   {
    "factory": "Dante",
    "pdNumber": "DR3843",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-21.png",
    "subitems": {
     "5": {
@@ -1881,7 +2007,9 @@
   {
    "factory": "Dante",
    "pdNumber": "DR3844",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-22.png",
    "subitems": {
     "4": {
@@ -1919,7 +2047,9 @@
   {
    "factory": "Dante",
    "pdNumber": "DR3845",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-23.png",
    "subitems": {
     "5": {
@@ -1951,7 +2081,9 @@
   {
    "factory": "Dante",
    "pdNumber": "DR3840",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-24.png",
    "subitems": {
     "5": {
@@ -1986,14 +2118,16 @@
   {
    "factory": "Dante",
    "pdNumber": "DR3841",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-25.png",
    "subitems": {
     "5": {
      "description": "Pattent Rose gold-Bernal"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -2017,14 +2151,16 @@
   {
    "factory": "Dante",
    "pdNumber": "LDBY-12-BRONZE",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-26.png",
    "subitems": {
     "5": {
      "description": "Pattent Bronze-Bernal"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -2039,14 +2175,16 @@
   {
    "factory": "Dante",
    "pdNumber": "DR3842",
+   "collection": "TL W's Derby Updates",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-27.png",
    "subitems": {
     "5": {
      "description": "Pattent Copper-Bernal"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -2070,7 +2208,9 @@
   {
    "factory": "Dante",
    "pdNumber": "GS-1",
+   "collection": "JUSTIN-GEORGE STRAIT EXOTICS",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "dante-28.png",
    "subitems": {
     "4": {
@@ -2080,7 +2220,7 @@
      "description": "Pirarucu glazed choc-Zinder"
     },
     "6": {
-     "status": "IN_PROGRESS"
+     "status": "FINISHED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2097,7 +2237,9 @@
   {
    "factory": "Dante",
    "pdNumber": "GS-2",
+   "collection": "JUSTIN-GEORGE STRAIT EXOTICS",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-29.png",
    "subitems": {
     "4": {
@@ -2107,7 +2249,7 @@
      "description": "FQ. Ostrich choc-Zinder"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2124,7 +2266,9 @@
   {
    "factory": "Dante",
    "pdNumber": "GS-3",
+   "collection": "JUSTIN-GEORGE STRAIT EXOTICS",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "dante-30.png",
    "subitems": {
     "4": {
@@ -2134,7 +2278,7 @@
      "description": "Pirarucu glazed mink - PM"
     },
     "6": {
-     "status": "IN_PROGRESS"
+     "status": "FINISHED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2151,7 +2295,9 @@
   {
    "factory": "Dante",
    "pdNumber": "GS-4",
+   "collection": "JUSTIN-GEORGE STRAIT EXOTICS",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-31.png",
    "subitems": {
     "4": {
@@ -2161,7 +2307,7 @@
      "description": "FQ ostrich Umber bruciato-Zinder"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2178,7 +2324,9 @@
   {
    "factory": "Dante",
    "pdNumber": "GS-5",
+   "collection": "JUSTIN-GEORGE STRAIT EXOTICS",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "dante-32.png",
    "subitems": {
     "4": {
@@ -2188,7 +2336,7 @@
      "description": "Pirarucu Forest-Zinder"
     },
     "6": {
-     "status": "IN_PROGRESS"
+     "status": "FINISHED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2205,7 +2353,9 @@
   {
    "factory": "Dante",
    "pdNumber": "GS-6",
+   "collection": "JUSTIN-GEORGE STRAIT EXOTICS",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-33.png",
    "subitems": {
     "4": {
@@ -2215,7 +2365,7 @@
      "description": "FQ Ostrich Agave-Zinder"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2232,7 +2382,9 @@
   {
    "factory": "Dante",
    "pdNumber": "LASSO-01",
+   "collection": "TL W's Vaquera Heirloom",
    "lineBuilder": "Edna",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "dante-34.png",
    "subitems": {
     "5": {
@@ -2250,7 +2402,9 @@
   {
    "factory": "Dante",
    "pdNumber": "STAR-01",
+   "collection": "TL W's Vaquera Heirloom",
    "lineBuilder": "Edna",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "dante-35.png",
    "subitems": {
     "4": {
@@ -2274,7 +2428,9 @@
   {
    "factory": "Dante",
    "pdNumber": "GAR15-01",
+   "collection": "BL THE GARDEN",
    "lineBuilder": "Edna",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "dante-36.png",
    "subitems": {
     "4": {
@@ -2298,7 +2454,9 @@
   {
    "factory": "Dante",
    "pdNumber": "LDBY-TRIAD-01",
+   "collection": "Tony Lama L's Vaquera",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-41.png",
    "subitems": {
     "4": {
@@ -2308,7 +2466,7 @@
      "description": "Texas Black cow-Acmod"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -2326,14 +2484,16 @@
   {
    "factory": "Dante",
    "pdNumber": "LDBY-TRIAD-02",
+   "collection": "Tony Lama L's Vaquera",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-42.png",
    "subitems": {
     "5": {
      "description": "Texas Almond cow-Acmond"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2347,14 +2507,16 @@
   {
    "factory": "Dante",
    "pdNumber": "LDBY-TRIAD-03",
+   "collection": "Tony Lama L's Vaquera",
    "lineBuilder": "Joshua",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-43.png",
    "subitems": {
     "5": {
      "description": "Texas whiskey cow-Acmod"
     },
     "6": {
-     "status": "APPROVED",
+     "status": "SHIPPED",
      "confDate": "2026-10-09"
     },
     "7": {
@@ -2369,14 +2531,16 @@
   {
    "factory": "Dante",
    "pdNumber": "LOAFERS MOCSITTCH",
+   "collection": "Chippewa M's Crepe Added 2026",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-44.png",
    "subitems": {
     "5": {
      "description": "Hunting silky fleshout- any color"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2390,14 +2554,16 @@
   {
    "factory": "Dante",
    "pdNumber": "PENNY LOAFER",
+   "collection": "Chippewa M's Crepe Added 2026",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-45.png",
    "subitems": {
     "5": {
      "description": "Chippewa nougat - Bretco"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2411,14 +2577,16 @@
   {
    "factory": "Dante",
    "pdNumber": "CLOG",
+   "collection": "Chippewa M's Crepe Added 2026",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-46.png",
    "subitems": {
     "5": {
      "description": "Hunting silky fleshout- any color"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2432,14 +2600,16 @@
   {
    "factory": "Dante",
    "pdNumber": "BLUDSTONE",
+   "collection": "Chippewa M's Crepe Added 2026",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-47.png",
    "subitems": {
     "5": {
      "description": "Chippewa nougat - Bretco"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2453,11 +2623,13 @@
   {
    "factory": "Dante",
    "pdNumber": "WCHEL-01",
+   "collection": "Chippewa W's Crepe",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-48.png",
    "subitems": {
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2468,11 +2640,13 @@
   {
    "factory": "Dante",
    "pdNumber": "WDES-01",
+   "collection": "Chippewa W's Crepe",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-49.png",
    "subitems": {
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2483,11 +2657,13 @@
   {
    "factory": "Dante",
    "pdNumber": "WDERB-01",
+   "collection": "Chippewa W's Crepe",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-50.png",
    "subitems": {
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2498,11 +2674,13 @@
   {
    "factory": "Dante",
    "pdNumber": "WLOAF-01",
+   "collection": "Chippewa W's Crepe",
    "lineBuilder": "Bubba",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-51.png",
    "subitems": {
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2513,14 +2691,16 @@
   {
    "factory": "Dante",
    "pdNumber": "ML-01",
+   "collection": "Tony Lama Black label",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-52.png",
    "subitems": {
     "5": {
      "description": "Lady hawk cognac-Curtiembres"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -2535,14 +2715,16 @@
   {
    "factory": "Dante",
    "pdNumber": "MJ-01",
+   "collection": "Tony Lama Black label",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-53.png",
    "subitems": {
     "5": {
      "description": "Lady hawk cognac-Curtiembres"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -2557,14 +2739,16 @@
   {
    "factory": "Dante",
    "pdNumber": "HB9-01",
+   "collection": "Tony Lama Black label",
    "lineBuilder": "Shelbi",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-54.png",
    "subitems": {
     "5": {
      "description": "Lady hawk cognac-Curtiembres"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -2579,7 +2763,9 @@
   {
    "factory": "Dante",
    "pdNumber": "1879AQHA-1",
+   "collection": "JUSTIN 1879 AQHA",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-55.png",
    "subitems": {
     "4": {
@@ -2589,7 +2775,7 @@
      "description": "Crazy Eagle Bronce - LeFarc"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2606,7 +2792,9 @@
   {
    "factory": "Dante",
    "pdNumber": "1879AQHA-2",
+   "collection": "JUSTIN 1879 AQHA",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-56.png",
    "subitems": {
     "4": {
@@ -2616,7 +2804,7 @@
      "description": "Dandelion Capite Black - LeFarc"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2633,7 +2821,9 @@
   {
    "factory": "Dante",
    "pdNumber": "1879AQHA-3",
+   "collection": "JUSTIN 1879 AQHA",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-57.png",
    "subitems": {
     "4": {
@@ -2643,7 +2833,7 @@
      "description": "Horizon Eagle Tangerine - LeFarc"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2660,7 +2850,9 @@
   {
    "factory": "Dante",
    "pdNumber": "1879AQHA-4",
+   "collection": "JUSTIN 1879 AQHA",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-58.png",
    "subitems": {
     "4": {
@@ -2670,7 +2862,7 @@
      "description": "Indian (Rough side) Snuff / Tan - Bernal"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2687,7 +2879,9 @@
   {
    "factory": "Dante",
    "pdNumber": "1879AQHA-5",
+   "collection": "JUSTIN 1879 AQHA",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "APPROVED",
    "photo": "dante-59.png",
    "subitems": {
     "4": {
@@ -2697,7 +2891,7 @@
      "description": "Sogano Siggaro (roughout) - Concurmex"
     },
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "CALCULATING"
@@ -2714,7 +2908,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "SY5432",
+   "collection": "Chippewa Sentry",
    "lineBuilder": "Shane",
+   "protoFirstLoad": "APPROVED",
    "photo": "coban-3.png",
    "subitems": {
     "6": {
@@ -2751,7 +2947,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "SY5433",
+   "collection": "Chippewa Sentry",
    "lineBuilder": "Shane",
+   "protoFirstLoad": "NA",
    "photo": "coban-4.png",
    "subitems": {
     "6": {
@@ -2783,7 +2981,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "SY5435",
+   "collection": "Chippewa Sentry",
    "lineBuilder": "Shane",
+   "protoFirstLoad": "APPROVED",
    "photo": "coban-5.png",
    "subitems": {
     "5": {
@@ -2826,11 +3026,13 @@
   {
    "factory": "Cobán",
    "pdNumber": "CREPEW-1",
+   "collection": "Justin Crepe",
    "lineBuilder": "Gerardo",
+   "protoFirstLoad": "APPROVED",
    "photo": "coban-6.png",
    "subitems": {
     "6": {
-     "status": "APPROVED"
+     "status": "SHIPPED"
     },
     "7": {
      "status": "SENT",
@@ -2842,14 +3044,16 @@
   {
    "factory": "Cobán",
    "pdNumber": "3133",
+   "collection": "Justin Pull-on roper",
    "lineBuilder": "Gerardo",
+   "protoFirstLoad": "APPROVED",
    "photo": "coban-7.png",
    "subitems": {
     "5": {
      "description": "As reference"
     },
     "6": {
-     "status": "APPROVED",
+     "status": "SHIPPED",
      "confDate": "2026-10-22"
     },
     "10": {
@@ -2861,7 +3065,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "ROP01",
+   "collection": "Justin Pull-on roper",
    "lineBuilder": "Norma",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "coban-8.png",
    "subitems": {
     "5": {
@@ -2880,7 +3086,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "ROP02",
+   "collection": "Justin Pull-on roper",
    "lineBuilder": "Norma",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "coban-9.png",
    "subitems": {
     "5": {
@@ -2899,7 +3107,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "ROP03",
+   "collection": "Justin Pull-on roper",
    "lineBuilder": "Norma",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "coban-10.png",
    "subitems": {
     "5": {
@@ -2918,14 +3128,16 @@
   {
    "factory": "Cobán",
    "pdNumber": "RP501",
+   "collection": "Justin Pull-on roper",
    "lineBuilder": "Gerardo",
+   "protoFirstLoad": "APPROVED",
    "photo": "coban-11.png",
    "subitems": {
     "5": {
      "description": "As reference"
     },
     "6": {
-     "status": "APPROVED",
+     "status": "SHIPPED",
      "confDate": "2026-10-22"
     },
     "10": {
@@ -2937,7 +3149,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "LACE01",
+   "collection": "Justin Pull-on roper",
    "lineBuilder": "Norma",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "coban-12.png",
    "subitems": {
     "5": {
@@ -2956,7 +3170,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "LACE02",
+   "collection": "Justin Pull-on roper",
    "lineBuilder": "Norma",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "coban-13.png",
    "subitems": {
     "5": {
@@ -2975,7 +3191,9 @@
   {
    "factory": "Cobán",
    "pdNumber": "LACE03",
+   "collection": "Justin Pull-on roper",
    "lineBuilder": "Norma",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "coban-14.png",
    "subitems": {
     "5": {
@@ -2994,7 +3212,9 @@
   {
    "factory": "Perugia",
    "pdNumber": "RN-02-PER",
+   "collection": "TL M'S RANCHERO UPDATES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "perugia-3.png",
    "subitems": {
     "4": {
@@ -3018,7 +3238,9 @@
   {
    "factory": "Perugia",
    "pdNumber": "RN-05-PER",
+   "collection": "TL M'S RANCHERO UPDATES",
    "lineBuilder": "Paul",
+   "protoFirstLoad": "IN_PROGRESS",
    "photo": "perugia-4.png",
    "subitems": {
     "4": {

@@ -2,6 +2,7 @@ import { handler, requireUser } from "@/lib/api";
 import { db } from "@/lib/db";
 import { assert, canEdit, canSeeBoard, permsFor } from "@/lib/perm";
 import { serializeStyle, STYLE_INCLUDE } from "@/lib/styles";
+import { unreadCounts } from "@/lib/unread";
 
 export const GET = handler(async () => {
   const me = await requireUser();
@@ -21,8 +22,10 @@ export const GET = handler(async () => {
     me: { id: me.id, name: me.name, type: me.type },
     perms: permsFor(me),
     factories,
-    // Only internal users get the user directory.
+    // Only internal users get the user and supplier directories.
     users: editor ? await db.user.findMany({ select: { id: true, name: true, type: true, isLineBuilder: true, companyId: true }, orderBy: { name: "asc" } }) : [],
+    t2Companies: editor ? await db.company.findMany({ where: { kind: "T2" }, select: { id: true, name: true }, orderBy: { name: "asc" } }) : [],
+    unread: await unreadCounts(me, styles.map((s) => s.id)),
     styles: styles.map(serializeStyle),
   };
 });

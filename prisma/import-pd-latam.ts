@@ -108,7 +108,7 @@ async function main() {
     const styleId = await db.$transaction((tx) =>
       createStyle(tx, {
         pdNumber: row.pdNumber,
-        collection: "",
+        collection: row.collection,
         lineBuilderId: lineBuilders.get(row.lineBuilder)!,
         t1CompanyId: factories.get(row.factory)!,
         photo,

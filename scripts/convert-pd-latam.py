@@ -41,6 +41,7 @@ SECOND_PROTO = {("VAQUERAS", "1911 CUTROO-1 2ND PROTO"): "1911 CUTROO-1",
                 ("DANTE", "LDBY-12-ROSE-02"): "LDBY-12-ROSE", ("DANTE", "LDBY-12-BRONZE-02"): "LDBY-12-BRONZE",
                 ("DANTE", "LDBY-12-COPPER-02"): "LDBY-12-COPPER"}
 SHIPPED = re.compile(r"(?<!to be )\b(shipped|shippedn|delivered)\b", re.I)
+FINISHED = re.compile(r"\bfinished\b", re.I)
 PENDING_PRICE = re.compile(r"pending price|negociation|negotiation", re.I)
 
 
@@ -181,12 +182,17 @@ def main(src, outdir):
             s_qty = qty(cell(r, L["s_qty"]))
             samples_requested = bool(g_qty or s_qty or as_date(cell(r, L["g_sub"])))
             proto = {}
+            # proto_first_load: what the first import used, before Proto had Finished and Shipped.
+            proto_first_load = None
             if is_na(p_qty_raw):
-                proto["status"] = "NA"
-            elif SHIPPED.search(p_text) or samples_requested:
-                proto["status"] = "APPROVED"
+                proto["status"] = proto_first_load = "NA"
+            elif samples_requested:
+                proto["status"] = proto_first_load = "APPROVED"
+            elif SHIPPED.search(p_text):
+                proto["status"], proto_first_load = "SHIPPED", "APPROVED"
             elif (qty(p_qty_raw) or 0) > 0 or clean(cell(r, L["p_etd"])):
-                proto["status"] = "IN_PROGRESS"
+                proto["status"] = "FINISHED" if FINISHED.search(p_text) else "IN_PROGRESS"
+                proto_first_load = "IN_PROGRESS"
             conf = as_date(cell(r, L.get("p2_etd"))) or as_date(cell(r, L["p_etd"]))
             if conf and proto:
                 proto["confDate"] = conf
@@ -255,6 +261,7 @@ def main(src, outdir):
 
             photo = pics.get((ws.title.strip(), f"F{r}"))
             row = {"sheet": sheet, "row": r, "factory": factory, "sample": sample, "sku": real_sku,
+                   "project": re.sub(r"\s+", " ", clean(cell(r, "B"))), "protoFirstLoad": proto_first_load,
                    "lineBuilder": designer or DEFAULT_LB[factory], "designerRaw": clean(cell(r, L["designer"])),
                    "statusText": status_text, "subitems": sub, "lines": lines, "photo": photo}
 
@@ -295,6 +302,7 @@ def main(src, outdir):
             for step in (6, 7):
                 if step in second["subitems"]:
                     sub[step] = second["subitems"][step]
+            s["protoFirstLoad"] = second["protoFirstLoad"] or s["protoFirstLoad"]
             s["photo"] = s["photo"] or second["photo"]
         photo_file = None
         if s["photo"]:
@@ -302,7 +310,8 @@ def main(src, outdir):
             photo_file = f"{s['sheet'].lower()}-{s['row']}{ext}"
             with open(os.path.join(outdir, "photos", photo_file), "wb") as f:
                 f.write(z.read(s["photo"]))
-        out.append({"factory": s["factory"], "pdNumber": s["pdNumber"], "lineBuilder": s["lineBuilder"],
+        out.append({"factory": s["factory"], "pdNumber": s["pdNumber"], "collection": s["project"], "lineBuilder": s["lineBuilder"],
+                    "protoFirstLoad": s["protoFirstLoad"],
                     "photo": photo_file, "subitems": {str(k): v for k, v in sorted(sub.items())},
                     "discussion": "\n".join(x for x in lines if x)})
     with open(os.path.join(outdir, "pd-latam.json"), "w") as f:

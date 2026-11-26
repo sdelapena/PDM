@@ -151,6 +151,11 @@ export const STEPS: Step[] = [
 
 export const STEP_BY_NO: Record<number, Step> = Object.fromEntries(STEPS.map((x) => [x.no, x]));
 
+/** Leather and Material 3 steps carry a T2 Supplier. */
+export function hasSupplier(step: Step): boolean {
+  return step.fields.includes("leather") || step.fields.includes("material");
+}
+
 export const PROTO_PRICE_STEP = 7;
 export const FINAL_PRICE_STEP = 16;
 

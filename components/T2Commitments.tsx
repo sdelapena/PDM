@@ -13,7 +13,7 @@ export interface Commitment {
   rounds: number;
 }
 
-/** Current-round subitems owned by users of a T2 supplier, soonest CONF first. Cancelled styles are left out. */
+/** Current-round subitems a T2 supplier is committed to: it is the Supplier, or one of its users is Owner. */
 export function commitmentsFor(companyId: string, users: UserLite[], styles: StyleDTO[]): Commitment[] {
   const owners = new Set(users.filter((u) => u.companyId === companyId).map((u) => u.id));
   const out: Commitment[] = [];
@@ -22,7 +22,7 @@ export function commitmentsFor(companyId: string, users: UserLite[], styles: Sty
     const rounds = new Map<number, number>();
     for (const x of style.subitems) rounds.set(x.stepNo, Math.max(rounds.get(x.stepNo) ?? 0, x.round));
     for (const sub of style.subitems) {
-      if (sub.ownerId && owners.has(sub.ownerId) && sub.round === rounds.get(sub.stepNo)) out.push({ style, sub, rounds: rounds.get(sub.stepNo)! });
+      if ((sub.supplierId === companyId || (sub.ownerId && owners.has(sub.ownerId))) && sub.round === rounds.get(sub.stepNo)) out.push({ style, sub, rounds: rounds.get(sub.stepNo)! });
     }
   }
   return out.sort(

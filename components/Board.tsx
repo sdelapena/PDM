@@ -253,7 +253,7 @@ export function Board() {
       {activeT2 ? (
         <>
           <div style={{ fontSize: 14, color: "#4a5068" }}>
-            Delivery commitments of <strong style={{ color: "#1c2033" }}>{activeT2.name}</strong>: current subitems where one of its users is Owner, soonest confirmed date first.
+            Delivery commitments of <strong style={{ color: "#1c2033" }}>{activeT2.name}</strong>: current subitems it supplies or where one of its users is Owner, soonest confirmed date first.
           </div>
           <T2Commitments rows={activeT2.rows} users={data.users} today={today} readOnly={!perms.edit} onPatch={(styleId, subId, patch) => patchSub(styleId, subId, patch)} />
         </>
@@ -365,7 +365,7 @@ export function Board() {
                         </button>
                       </span>
                     </div>
-                    {isOpen ? <Subitems style={s} readOnly={!perms.edit} users={data.users} today={today} onPatch={(subId, patch, optimistic) => patchSub(s.id, subId, patch, optimistic)} onError={setToast} /> : null}
+                    {isOpen ? <Subitems style={s} readOnly={!perms.edit} users={data.users} suppliers={data.t2Companies} today={today} onPatch={(subId, patch, optimistic) => patchSub(s.id, subId, patch, optimistic)} onError={setToast} /> : null}
                   </div>
                 );
               })}

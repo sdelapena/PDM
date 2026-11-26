@@ -3,13 +3,14 @@ import { STEP_BY_NO, stepTitle } from "@/lib/catalog";
 import { db } from "@/lib/db";
 import { assert } from "@/lib/perm";
 
-// The only data a T2 user can read: the subitems they own. No prices, discussion or other steps.
+// The only data a T2 user can read: subitems they own or their company supplies. No prices, discussion or other steps.
 export const GET = handler(async () => {
   const me = await requireUser();
   assert(me.type === "T2");
   const company = me.companyId ? await db.company.findUnique({ where: { id: me.companyId }, select: { name: true } }) : null;
   const mine = await db.subitem.findMany({
-    where: { ownerId: me.id, style: { deletedAt: null, cancelledAt: null, t1Company: { active: true } } },
+    // A T2 user sees what they own plus everything supplied by their company.
+    where: { OR: [{ ownerId: me.id }, ...(me.companyId ? [{ supplierId: me.companyId }] : [])], style: { deletedAt: null, cancelledAt: null, t1Company: { active: true } } },
     select: {
       id: true, styleId: true, stepNo: true, round: true, status: true, reqDate: true, confDate: true, realDate: true, description: true,
       style: { select: { pdNumber: true, collection: true, t1Company: { select: { name: true } } } },

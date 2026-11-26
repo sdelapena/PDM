@@ -61,6 +61,7 @@ model Company {
 
   users    User[]
   styles   Style[]
+  suppliedSubitems Subitem[]
 
   @@unique([kind, name])
 }
@@ -100,6 +101,9 @@ model Subitem {
   status         String
   ownerId        String?
   owner          User?     @relation(fields: [ownerId], references: [id], onDelete: SetNull)
+  // T2 company that supplies the leather / material (leather and Material 3 steps only).
+  supplierId     String?
+  supplier       Company?  @relation(fields: [supplierId], references: [id], onDelete: SetNull)
   reqDate        DateTime? @db.Date
   confDate       DateTime? @db.Date
   realDate       DateTime? @db.Date
@@ -114,6 +118,7 @@ model Subitem {
 
   @@unique([styleId, stepNo, round])
   @@index([ownerId])
+  @@index([supplierId])
 }
 
 model DiscussionMessage {

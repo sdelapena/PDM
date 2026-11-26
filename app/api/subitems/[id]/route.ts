@@ -1,6 +1,6 @@
 import type { Prisma } from "@prisma/client";
 import { body, dateToIso, handler, HttpError, isoToDateOrNull, requireUser } from "@/lib/api";
-import { REJECTED, statusLabel, STEP_BY_NO, stepTitle } from "@/lib/catalog";
+import { hasSupplier, REJECTED, statusLabel, STEP_BY_NO, stepTitle } from "@/lib/catalog";
 import { db } from "@/lib/db";
 import { addDays, fmtDate } from "@/lib/logic";
 import { notifyLater } from "@/lib/notify";
@@ -68,6 +68,25 @@ export const PATCH = handler(async (req, ctx: RouteContext<"/api/subitems/[id]">
       const prev = sub.ownerId ? await db.user.findUnique({ where: { id: sub.ownerId } }) : null;
       data.ownerId = ownerId;
       logs.push({ text: `${title}: owner → ${owner?.name ?? "—"}`, field: "owner", oldValue: prev?.name ?? null, newValue: owner?.name ?? null });
+    }
+  }
+
+  if ("supplierId" in b) {
+    if (!hasSupplier(step)) throw new HttpError(400, `${step.name} doesn't have a supplier.`);
+    const supplierId = typeof b.supplierId === "string" && b.supplierId ? b.supplierId : null;
+    if (supplierId !== sub.supplierId) {
+      const supplier = supplierId ? await db.company.findFirst({ where: { id: supplierId, kind: "T2" } }) : null;
+      if (supplierId && !supplier) throw new HttpError(400, "Choose a valid T2 supplier.");
+      const prev = sub.supplierId ? await db.company.findUnique({ where: { id: sub.supplierId } }) : null;
+      data.supplierId = supplierId;
+      logs.push({ text: `${title}: supplier → ${supplier?.name ?? "—"}`, field: "supplier", oldValue: prev?.name ?? null, newValue: supplier?.name ?? null });
+      // The supplier's first user becomes Owner; with no users yet, the Owner stays as it is.
+      const supplierUser = supplier ? await db.user.findFirst({ where: { companyId: supplier.id }, orderBy: { createdAt: "asc" } }) : null;
+      if (supplierUser && supplierUser.id !== (data.ownerId ?? sub.ownerId)) {
+        const prevOwner = sub.ownerId ? await db.user.findUnique({ where: { id: sub.ownerId } }) : null;
+        data.ownerId = supplierUser.id;
+        logs.push({ text: `${title}: owner → ${supplierUser.name}`, field: "owner", oldValue: prevOwner?.name ?? null, newValue: supplierUser.name });
+      }
     }
   }
 

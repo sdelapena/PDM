@@ -10,7 +10,7 @@ export type Tx = Prisma.TransactionClient;
 export const STYLE_INCLUDE = {
   t1Company: { select: { id: true, name: true } },
   lineBuilder: { select: { id: true, name: true } },
-  subitems: { include: { owner: { select: { name: true } } }, orderBy: [{ stepNo: "asc" }, { round: "asc" }] },
+  subitems: { include: { owner: { select: { name: true } }, supplier: { select: { name: true } } }, orderBy: [{ stepNo: "asc" }, { round: "asc" }] },
   _count: { select: { messages: true, subscriptions: true } },
 } satisfies Prisma.StyleInclude;
 
@@ -40,6 +40,8 @@ export function serializeStyle(s: FullStyle) {
       status: x.status,
       ownerId: x.ownerId,
       ownerName: x.owner?.name ?? null,
+      supplierId: x.supplierId,
+      supplierName: x.supplier?.name ?? null,
       reqDate: dateToIso(x.reqDate),
       confDate: dateToIso(x.confDate),
       realDate: dateToIso(x.realDate),

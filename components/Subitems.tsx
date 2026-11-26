@@ -1,18 +1,19 @@
 "use client";
 
 import { useState } from "react";
-import { COMPLETE, SECTIONS, STEP_BY_NO, statusLabel, statusPill, stepTitle } from "@/lib/catalog";
+import { COMPLETE, hasSupplier, SECTIONS, statusLabel, statusPill, STEP_BY_NO, stepTitle } from "@/lib/catalog";
 import { effectiveStatus, hasAlert, isLate, sectionStates } from "@/lib/logic";
 import type { StyleDTO } from "@/lib/styles";
 import { CommitInput, pillStyle, uploadPhoto } from "./ui";
 
 export type Sub = StyleDTO["subitems"][number];
-export type SubPatch = Partial<Pick<Sub, "status" | "ownerId" | "reqDate" | "confDate" | "realDate" | "date" | "price" | "targetPrice" | "trackingNumber" | "description" | "photo">> & { pairs?: number | null };
+export type SubPatch = Partial<Pick<Sub, "status" | "ownerId" | "reqDate" | "confDate" | "realDate" | "date" | "price" | "targetPrice" | "trackingNumber" | "description" | "photo" | "supplierId">> & { pairs?: number | null };
 
 interface Props {
   style: StyleDTO;
   readOnly: boolean;
   users: { id: string; name: string }[];
+  suppliers: { id: string; name: string }[];
   today: string;
   onPatch: (subId: string, patch: SubPatch, optimistic?: boolean) => void;
   onError: (message: string) => void;
@@ -145,11 +146,18 @@ function Row({ sub, rounds, p }: { sub: Sub; rounds: number; p: Props }) {
         {step.fields.includes("photo") ? <PhotoField sub={sub} pd={pd} disabled={locked} onPatch={p.onPatch} onError={p.onError} /> : null}
         {step.fields.includes("targetPrice") ? <Money label="Target Price" aria={`Target price for ${pd}`} value={sub.targetPrice} disabled={locked} onCommit={(v) => patch({ targetPrice: v })} /> : null}
         {step.fields.includes("price") ? <Money label="Price" aria={`${step.name} for ${pd}`} value={sub.price} disabled={locked} onCommit={(v) => patch({ price: v })} /> : null}
-        {step.fields.includes("leather") || step.fields.includes("material") ? (
-          <label className="flabel">
-            {step.fields.includes("material") ? "Material 3 Desc." : "Leather / Color"}
-            <CommitInput className="fld" style={{ width: 300, maxWidth: "100%" }} maxLength={40} disabled={locked} value={sub.description ?? ""} placeholder={step.fields.includes("material") ? "e.g. Cotton lining / Natural" : "e.g. Crazy Horse / Brown"} onCommit={(v) => patch({ description: v.trim() || null })} />
-          </label>
+        {hasSupplier(step) ? (
+          <span className="flabel" style={{ display: "grid", gridTemplateColumns: "max-content minmax(0, 300px)", alignItems: "center", gap: "4px 6px", padding: "4px 0" }}>
+            <span>Supplier</span>
+            <select className="osel" disabled={locked} aria-label={`Supplier, ${title}, ${pd}`} value={sub.supplierId ?? ""} onChange={(e) => patch({ supplierId: e.target.value || null })}>
+              <option value="">—</option>
+              {p.suppliers.length
+                ? p.suppliers.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)
+                : sub.supplierId ? <option value={sub.supplierId}>{sub.supplierName}</option> : null}
+            </select>
+            <span>{step.fields.includes("material") ? "Material 3 Desc." : "Leather / Color"}</span>
+            <CommitInput className="fld" style={{ width: "100%" }} maxLength={40} disabled={locked} aria-label={`Description, ${title}, ${pd}`} value={sub.description ?? ""} placeholder={step.fields.includes("material") ? "e.g. Cotton lining / Natural" : "e.g. Crazy Horse / Brown"} onCommit={(v) => patch({ description: v.trim() || null })} />
+          </span>
         ) : null}
         {step.fields.includes("pairs") ? (
           <label className="flabel">

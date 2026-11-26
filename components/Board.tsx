@@ -8,6 +8,7 @@ import { DiscussionPanel, HistoryPanel, Legend, NotificationsPanel, StyleForm, t
 import { Shell, type ViewItem } from "./Shell";
 import { Subitems, type SubPatch } from "./Subitems";
 import { commitmentsFor, T2Commitments } from "./T2Commitments";
+import { commitmentMatches, searchStyles } from "@/lib/search";
 import { api, ConfirmDialog, pillStyle, Toast } from "./ui";
 
 interface BoardData {
@@ -32,6 +33,9 @@ export function Board() {
   const [data, setData] = useState<BoardData | null>(null);
   const [loadError, setLoadError] = useState("");
   const [tab, setTab] = useState("ALL");
+  const [query, setQuery] = useState("");
+  const [t2MenuOpen, setT2MenuOpen] = useState(false);
+  const t2MenuRef = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(new Set());
   const [hideFinalized, setHideFinalized] = useState(false);
@@ -66,6 +70,18 @@ export function Board() {
       window.removeEventListener("resize", close);
     };
   }, [rowMenu]);
+
+  useEffect(() => {
+    if (!t2MenuOpen) return;
+    const away = (e: MouseEvent) => t2MenuRef.current && !t2MenuRef.current.contains(e.target as Node) && setT2MenuOpen(false);
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && setT2MenuOpen(false);
+    document.addEventListener("mousedown", away);
+    document.addEventListener("keydown", esc);
+    return () => {
+      document.removeEventListener("mousedown", away);
+      document.removeEventListener("keydown", esc);
+    };
+  }, [t2MenuOpen]);
 
   const replaceStyle = useCallback((s: StyleDTO) => {
     setData((d) => d && { ...d, styles: d.styles.some((x) => x.id === s.id) ? d.styles.map((x) => (x.id === s.id ? s : x)) : sortStyles([...d.styles, s]) });
@@ -110,9 +126,12 @@ export function Board() {
       const latest = latestRounds(s.subitems);
       return { s, status, sections: sectionStates(s.subitems, today), proto: fmtPrice(latest.get(PROTO_PRICE_STEP)?.price), final: fmtPrice(latest.get(FINAL_PRICE_STEP)?.price) };
     });
-    const visible = rows.filter((r) => !hideFinalized || r.status !== "FINALIZED");
-    return { rows, visible };
-  }, [data, today, hideFinalized]);
+    const search = searchStyles(data.styles, query);
+    // With a search, counts and lists only include matching styles.
+    const matching = search ? rows.filter((r) => search.styles.has(r.s.id)) : rows;
+    const visible = matching.filter((r) => !hideFinalized || r.status !== "FINALIZED");
+    return { rows, matching, visible, search };
+  }, [data, today, hideFinalized, query]);
 
   if (!data || !view) {
     return (
@@ -127,7 +146,14 @@ export function Board() {
   const { me, perms, factories } = data;
   // T1 users only get their own factory tab.
   const single = me.type === "T1";
-  const t2Tabs = perms.edit ? data.t2Companies.map((c) => ({ id: `T2:${c.id}`, name: c.name, rows: commitmentsFor(c.id, data.users, data.styles) })) : [];
+  const ownerName = new Map(data.users.map((u) => [u.id, u.name]));
+  const t2Tabs = perms.edit
+    ? data.t2Companies.map((c) => ({
+        id: `T2:${c.id}`,
+        name: c.name,
+        rows: commitmentsFor(c.id, data.users, data.styles).filter((x) => commitmentMatches(x, ownerName.get(x.sub.ownerId ?? ""), query)),
+      }))
+    : [];
   const activeT2 = t2Tabs.find((t) => t.id === tab);
   const activeTab = single ? (factories[0]?.id ?? "") : activeT2 || factories.some((f) => f.id === tab) ? tab : "ALL";
   const tabs = [...(single ? [] : [{ id: "ALL", name: "All" }]), ...factories];
@@ -136,8 +162,8 @@ export function Board() {
     .map((f) => ({
       factory: f,
       color: GROUP_COLORS[factories.indexOf(f) % GROUP_COLORS.length],
-      total: view.rows.filter((r) => r.s.factoryId === f.id).length,
-      risk: view.rows.filter((r) => r.s.factoryId === f.id && r.status === "AT_RISK").length,
+      total: view.matching.filter((r) => r.s.factoryId === f.id).length,
+      risk: view.matching.filter((r) => r.s.factoryId === f.id && r.status === "AT_RISK").length,
       rows: view.visible.filter((r) => r.s.factoryId === f.id),
     }))
     .filter((g) => g.rows.length > 0)
@@ -147,7 +173,7 @@ export function Board() {
       return {
         ...g,
         collections: names.map((name) => {
-          const all = view.rows.filter((r) => r.s.factoryId === g.factory.id && r.s.collection === name);
+          const all = view.matching.filter((r) => r.s.factoryId === g.factory.id && r.s.collection === name);
           return { key: `${g.factory.id}|${name}`, name, total: all.length, risk: all.filter((r) => r.status === "AT_RISK").length, rows: g.rows.filter((r) => r.s.collection === name) };
         }),
       };
@@ -229,7 +255,7 @@ export function Board() {
       <div role="tablist" aria-label="Factories" style={{ display: "flex", flexWrap: "wrap", gap: 4, borderBottom: "1px solid #dcdfe8" }}>
         {tabs.map((t) => {
           const active = t.id === activeTab;
-          const n = t.id === "ALL" ? view.rows.length : view.rows.filter((r) => r.s.factoryId === t.id).length;
+          const n = t.id === "ALL" ? view.matching.length : view.matching.filter((r) => r.s.factoryId === t.id).length;
           return (
             <button key={t.id} className="tab" role="tab" aria-selected={active} onClick={() => setTab(t.id)} style={active ? { color: "#1c2033", fontWeight: 700, boxShadow: "inset 0 -3px 0 #2f5fd0" } : { color: "#4a5068", fontWeight: 500 }}>
               {t.name}
@@ -237,17 +263,63 @@ export function Board() {
             </button>
           );
         })}
-        {t2Tabs.length ? <span aria-hidden="true" style={{ width: 1, alignSelf: "stretch", margin: "10px 8px", background: "#dcdfe8" }} /> : null}
-        {t2Tabs.map((t) => {
-          const active = t.id === activeTab;
-          return (
-            <button key={t.id} className="tab" role="tab" aria-selected={active} onClick={() => setTab(t.id)} style={active ? { color: "#1c2033", fontWeight: 700, boxShadow: "inset 0 -3px 0 #0f8a8a" } : { color: "#4a5068", fontWeight: 500 }}>
-              <span style={{ fontSize: 11, fontWeight: 700, color: "#0f8a8a" }}>T2</span>
-              {t.name}
-              <span style={{ fontSize: 12, fontWeight: 600, padding: "2px 8px", borderRadius: 10, ...(active ? { background: "#0f8a8a", color: "#ffffff" } : { background: "#eceef3", color: "#4a5068" }) }}>{t.rows.length}</span>
-            </button>
-          );
-        })}
+        {t2Tabs.length ? (
+          <>
+            <span aria-hidden="true" style={{ width: 1, alignSelf: "stretch", margin: "10px 8px", background: "#dcdfe8" }} />
+            <div ref={t2MenuRef} style={{ position: "relative", display: "flex" }}>
+              <button
+                className="tab"
+                role="tab"
+                aria-selected={!!activeT2}
+                aria-haspopup="true"
+                aria-expanded={t2MenuOpen}
+                onClick={() => setT2MenuOpen(!t2MenuOpen)}
+                style={activeT2 ? { color: "#1c2033", fontWeight: 700, boxShadow: "inset 0 -3px 0 #0f8a8a" } : { color: "#4a5068", fontWeight: 500 }}
+              >
+                <span style={{ fontSize: 11, fontWeight: 700, color: "#0f8a8a" }}>T2</span>
+                {activeT2 ? <>· {activeT2.name}<span style={{ fontSize: 12, fontWeight: 600, padding: "2px 8px", borderRadius: 10, background: "#0f8a8a", color: "#ffffff" }}>{activeT2.rows.length}</span></> : "Suppliers"}
+                <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+              </button>
+              {t2MenuOpen ? (
+                <div role="menu" className="menu" style={{ position: "absolute", left: 0, top: 48, minWidth: 260, maxHeight: 420, overflowY: "auto" }}>
+                  {t2Tabs.map((t) => (
+                    <button
+                      key={t.id}
+                      role="menuitemradio"
+                      aria-checked={t.id === activeTab}
+                      className="menuitem"
+                      style={{ minHeight: 40, color: t.rows.length ? "#1c2033" : "#6b7086", fontWeight: t.id === activeTab ? 700 : 400 }}
+                      onClick={() => {
+                        setTab(t.id);
+                        setT2MenuOpen(false);
+                      }}
+                    >
+                      {t.name}
+                      <span style={{ fontSize: 12, fontWeight: 600, padding: "2px 8px", borderRadius: 10, background: t.rows.length ? "#d3eef1" : "#eceef3", color: t.rows.length ? "#0b4a52" : "#6b7086", fontVariantNumeric: "tabular-nums" }}>{t.rows.length}</span>
+                    </button>
+                  ))}
+                </div>
+              ) : null}
+            </div>
+          </>
+        ) : null}
+        <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", padding: "4px 0" }}>
+          <div style={{ position: "relative", display: "flex", alignItems: "center" }}>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style={{ position: "absolute", left: 10 }}>
+              <circle cx="7" cy="7" r="4.5" fill="none" stroke="#6b7086" strokeWidth="1.6" />
+              <path d="M10.5 10.5L14 14" stroke="#6b7086" strokeWidth="1.6" strokeLinecap="round" />
+            </svg>
+            <input
+              type="search"
+              aria-label={activeT2 ? "Search commitments" : "Search styles"}
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder={activeT2 ? "Search PD #, factory, subitem, owner…" : "Search SKU, collection, leather, supplier…"}
+              className="fld"
+              style={{ width: 300, maxWidth: "70vw", height: 36, paddingLeft: 32, fontSize: 14 }}
+            />
+          </div>
+        </div>
       </div>
 
       {activeT2 ? (
@@ -282,7 +354,7 @@ export function Board() {
                 </div>
               ) : null}
               {g.collections.map((c) => {
-                const collapsed = collapsedGroups.has(c.key);
+                const collapsed = !view.search && collapsedGroups.has(c.key);
                 return (
                 <div key={c.key}>
                   <button
@@ -297,7 +369,8 @@ export function Board() {
                     <span style={{ fontSize: 12, color: "#5a6075" }}>{c.total} styles · {c.risk} at risk</span>
                   </button>
                   {collapsed ? null : c.rows.map(({ s, status, sections, proto, final }) => {
-                const isOpen = open.has(s.id);
+                const hits = view.search?.subitems.get(s.id);
+                const isOpen = open.has(s.id) || !!hits;
                 const ui = STYLE_STATUS_UI[status as StyleStatus];
                 const rowBg = status === "FINALIZED" ? { background: "#eef9f2" } : status === "CANCELLED" ? { background: "#c9cdd6", color: "#2a2e3b" } : {};
                 return (
@@ -365,7 +438,7 @@ export function Board() {
                         </button>
                       </span>
                     </div>
-                    {isOpen ? <Subitems style={s} readOnly={!perms.edit} users={data.users} suppliers={data.t2Companies} today={today} onPatch={(subId, patch, optimistic) => patchSub(s.id, subId, patch, optimistic)} onError={setToast} /> : null}
+                    {isOpen ? <Subitems style={s} readOnly={!perms.edit} users={data.users} suppliers={data.t2Companies} highlight={hits} today={today} onPatch={(subId, patch, optimistic) => patchSub(s.id, subId, patch, optimistic)} onError={setToast} /> : null}
                   </div>
                 );
               })}
@@ -374,7 +447,7 @@ export function Board() {
               })}
             </div>
           ))}
-          {shown.length === 0 ? <div style={{ padding: 32, textAlign: "center", fontSize: 14, color: "#5a6075" }}>No styles match this view.</div> : null}
+          {shown.length === 0 ? <div style={{ padding: 32, textAlign: "center", fontSize: 14, color: "#5a6075" }}>{view.search ? `No styles match “${query.trim()}” in this tab.` : "No styles match this view."}</div> : null}
         </div>
       </div>
       )}

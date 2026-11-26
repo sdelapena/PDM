@@ -14,6 +14,8 @@ interface Props {
   readOnly: boolean;
   users: { id: string; name: string }[];
   suppliers: { id: string; name: string }[];
+  /** Subitems that matched the board search; shown highlighted. */
+  highlight?: Set<string>;
   today: string;
   onPatch: (subId: string, patch: SubPatch, optimistic?: boolean) => void;
   onError: (message: string) => void;
@@ -105,7 +107,7 @@ function Row({ sub, rounds, p }: { sub: Sub; rounds: number; p: Props }) {
   const patch = (x: SubPatch) => p.onPatch(sub.id, x);
 
   return (
-    <div className="sub" style={{ borderTop: "1px solid #eceef3", background: alert ? "#fdeced" : COMPLETE.has(status) ? "#eef9f2" : "#ffffff" }}>
+    <div className="sub" style={{ borderTop: "1px solid #eceef3", background: p.highlight?.has(sub.id) ? "#fff4c2" : alert ? "#fdeced" : COMPLETE.has(status) ? "#eef9f2" : "#ffffff", boxShadow: p.highlight?.has(sub.id) ? "inset 3px 0 0 #d9a400" : undefined }}>
       <span />
       <span className="sc" title={title}>{title}</span>
       <span className="sc">

@@ -21,7 +21,7 @@ interface Props {
   onError: (message: string) => void;
 }
 
-function DateLine({ label, value, late, disabled, aria, dashed, onChange }: { label: string; value: string | null; late?: boolean; disabled: boolean; aria: string; dashed?: boolean; onChange: (v: string | null) => void }) {
+export function DateLine({ label, value, late, disabled, aria, dashed, onChange }: { label: string; value: string | null; late?: boolean; disabled: boolean; aria: string; dashed?: boolean; onChange: (v: string | null) => void }) {
   return (
     <span style={{ display: "grid", gridTemplateColumns: "38px 1fr", alignItems: "center", minHeight: 20, borderTop: dashed ? "1px dashed #e6e8ef" : undefined }}>
       <span style={{ fontSize: 11, fontWeight: 600, color: "#5a6075" }}>{label}</span>
@@ -30,7 +30,7 @@ function DateLine({ label, value, late, disabled, aria, dashed, onChange }: { la
   );
 }
 
-function Money({ label, aria, value, disabled, onCommit }: { label: string; aria: string; value: string | null; disabled: boolean; onCommit: (v: string | null) => void }) {
+export function Money({ label, aria, value, disabled, onCommit }: { label: string; aria: string; value: string | null; disabled: boolean; onCommit: (v: string | null) => void }) {
   return (
     <label className="flabel">
       {label}
@@ -50,7 +50,7 @@ function Money({ label, aria, value, disabled, onCommit }: { label: string; aria
   );
 }
 
-function PhotoField({ sub, pd, disabled, onPatch, onError }: { sub: Sub; pd: string; disabled: boolean; onPatch: Props["onPatch"]; onError: Props["onError"] }) {
+export function PhotoField({ sub, pd, disabled, onPatch, onError }: { sub: Sub; pd: string; disabled: boolean; onPatch: (subId: string, patch: SubPatch, optimistic?: boolean) => void; onError: (message: string) => void }) {
   const [busy, setBusy] = useState(false);
   return (
     <span style={{ display: "inline-flex", alignItems: "center", gap: 10 }}>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { SECTIONS } from "@/lib/catalog";
+import { SECTIONS, STEP_BY_NO } from "@/lib/catalog";
 import { SECTION_STATE_UI, sectionStates, STYLE_STATUS_UI, styleStatus, todayISO, type StyleStatus } from "@/lib/logic";
 import type { StyleDTO } from "@/lib/styles";
 import { DiscussionPanel, HistoryPanel, Legend, NotificationsPanel, StyleForm, type UserLite } from "./Panels";
@@ -9,6 +9,10 @@ import { Shell, type ViewItem } from "./Shell";
 import { Subitems, type SubPatch } from "./Subitems";
 import { commitmentsFor, T2Commitments } from "./T2Commitments";
 import { PRICE_COLUMNS, PriceCells } from "./PriceRow";
+import { AREA_VIEWS, AreaCells, STEP_COL_WIDTH, type AreaView } from "./SectionView";
+
+type BoardView = "standard" | "price" | AreaView;
+const VIEW_LABELS: Record<BoardView, string> = { standard: "Standard View", price: "Price View", design: AREA_VIEWS.design.label, commercial: AREA_VIEWS.commercial.label };
 import { commitmentMatches, searchStyles } from "@/lib/search";
 import { api, ConfirmDialog, pillStyle, Toast } from "./ui";
 
@@ -41,7 +45,9 @@ export function Board() {
   const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(new Set());
   const [hideFinalized, setHideFinalized] = useState(false);
   const [showPics, setShowPics] = useState(false);
-  const [priceView, setPriceView] = useState(false);
+  const [boardView, setBoardView] = useState<BoardView>("standard");
+  const priceView = boardView === "price";
+  const area: AreaView | null = boardView === "design" || boardView === "commercial" ? boardView : null;
   const [rowMenu, setRowMenu] = useState<{ id: string; right: number; top?: number; bottom?: number } | null>(null);
   const [panel, setPanel] = useState<Panel | null>(null);
   const [confirm, setConfirm] = useState<{ kind: "cancel" | "delete"; styleId: string } | null>(null);
@@ -181,9 +187,14 @@ export function Board() {
     });
   const shown = groups.flatMap((g) => g.rows);
   const pic = showPics ? "66px " : "";
-  const cols = priceView
-    ? `${pic}130px 150px 130px 120px 140px 140px 140px 150px minmax(0,1fr)`
-    : `44px ${pic}130px 170px 150px 176px 120px 112px minmax(0,1fr)`;
+  const cols = area
+    ? `${pic}130px 150px 120px repeat(${AREA_VIEWS[area].steps.length}, ${STEP_COL_WIDTH}px)`
+    : priceView
+      ? `${pic}130px 150px 130px 120px 140px 140px 140px 150px minmax(0,1fr)`
+      : `44px ${pic}130px 170px 150px 176px 120px 112px minmax(0,1fr)`;
+  const tableWidth = area ? 400 + AREA_VIEWS[area].steps.length * STEP_COL_WIDTH : priceView ? 1100 : 940;
+  // In the wide area views the photo and PD # stay visible while scrolling sideways.
+  const sticky = (left: number): React.CSSProperties | undefined => (area ? { position: "sticky", left, zIndex: 2, background: "inherit" } : undefined);
   const panelStyle = panelStyleId ? data.styles.find((s) => s.id === panelStyleId) : undefined;
   const confirmStyle = confirm ? data.styles.find((s) => s.id === confirm.styleId) : undefined;
   const menuStyle = rowMenu ? data.styles.find((s) => s.id === rowMenu.id) : undefined;
@@ -200,7 +211,13 @@ export function Board() {
     { label: "Hide Finalized", role: "menuitemcheckbox", checked: hideFinalized, onClick: () => setHideFinalized(!hideFinalized) },
     { label: "Collapse all", role: "menuitem", onClick: () => setOpen(new Set()) },
     { label: showPics ? "Without picture" : "With picture", role: "menuitem", onClick: () => setShowPics(!showPics) },
-    { label: priceView ? "Standard View" : "Price View", role: "menuitem", onClick: () => setPriceView(!priceView) },
+    ...(["standard", "price", "design", "commercial"] as BoardView[]).map((v, i) => ({
+      label: VIEW_LABELS[v],
+      role: "menuitemradio" as const,
+      checked: boardView === v,
+      dividerBefore: i === 0,
+      onClick: () => setBoardView(v),
+    })),
   ];
 
   function toggleGroup(key: string) {
@@ -257,7 +274,7 @@ export function Board() {
   return (
     <Shell heading="Justin" userName={me.name} admin={perms.admin} onAdd={perms.manageStyles && factories.length ? () => setPanel({ kind: "add" }) : undefined}
       viewItems={viewItems}
-      viewLabel={priceView ? "Price View" : "View"}
+      viewLabel={boardView === "standard" ? "View" : VIEW_LABELS[boardView]}
       search={{
         value: query,
         onChange: setQuery,
@@ -327,16 +344,20 @@ export function Board() {
         </>
       ) : (
       <div className="tablewrap">
-        <div style={{ minWidth: (priceView ? 1100 : 940) + (showPics ? 66 : 0) }}>
+        <div style={{ minWidth: tableWidth + (showPics ? 66 : 0), width: area ? "max-content" : undefined }}>
           <div className="grid-row thead" style={{ gridTemplateColumns: cols }}>
-            {priceView ? null : <div className="cell" />}
-            {showPics ? <div className="cell">Photo</div> : null}
-            <div className="cell">PD # / SKU</div>
+            {priceView || area ? null : <div className="cell" />}
+            {showPics ? <div className="cell" style={sticky(0)}>Photo</div> : null}
+            <div className="cell" style={sticky(showPics ? 66 : 0)}>PD # / SKU</div>
             <div className="cell">Collection</div>
             <div className="cell">Line Builder</div>
-            {priceView ? null : <div className="cell">Progress</div>}
-            <div className="cell">Status</div>
-            {priceView ? PRICE_COLUMNS.map((c) => <div key={c.step} className="cell">{c.label}</div>) : <div className="cell" style={{ textAlign: "center" }}>Actions</div>}
+            {priceView || area ? null : <div className="cell">Progress</div>}
+            {area ? null : <div className="cell">Status</div>}
+            {area
+              ? AREA_VIEWS[area].steps.map((no) => <div key={no} className="cell" style={{ borderLeft: "1px solid #e3e6ee" }}>{STEP_BY_NO[no].name}</div>)
+              : priceView
+                ? PRICE_COLUMNS.map((c) => <div key={c.step} className="cell">{c.label}</div>)
+                : <div className="cell" style={{ textAlign: "center" }}>Actions</div>}
           </div>
 
           {groups.map((g) => (
@@ -368,7 +389,7 @@ export function Board() {
                 const ui = STYLE_STATUS_UI[status as StyleStatus];
                 const rowBg = status === "FINALIZED" ? { background: "#eef9f2" } : status === "CANCELLED" ? { background: "#c9cdd6", color: "#2a2e3b" } : {};
                 const photoCell = showPics ? (
-                  <span className="cell" style={{ padding: "6px 8px", overflow: "visible" }}>
+                  <span className="cell" style={{ padding: "6px 8px", overflow: "visible", ...sticky(0) }}>
                     {s.photo ? (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={s.photo} alt={`Photo of ${s.pdNumber}`} style={{ width: 50, height: 50, objectFit: "cover", borderRadius: 6, border: "1px solid #dfe2ea", display: "block" }} />
@@ -383,6 +404,17 @@ export function Board() {
                     )}
                   </span>
                 ) : null;
+                if (area) {
+                  return (
+                    <div key={s.id} className="grid-row" style={{ gridTemplateColumns: cols, alignItems: "stretch", borderBottom: "1px solid #e6e8ef", background: "#ffffff", ...rowBg }}>
+                      {photoCell}
+                      <span className="cell" style={{ fontWeight: 600, paddingTop: 12, boxShadow: "inset -1px 0 0 #e3e6ee", ...sticky(showPics ? 66 : 0) }} title={s.pdNumber}>{s.pdNumber}</span>
+                      <span className="cell" style={{ paddingTop: 12 }} title={s.collection}>{s.collection}</span>
+                      <span className="cell" style={{ paddingTop: 12 }}>{s.lineBuilderName ?? "—"}</span>
+                      <AreaCells area={area} style={s} readOnly={!perms.edit} users={data.users} suppliers={data.t2Companies} today={today} onPatch={(subId, patch, optimistic) => patchSub(s.id, subId, patch, optimistic)} onError={setToast} />
+                    </div>
+                  );
+                }
                 if (priceView) {
                   return (
                     <div key={s.id} className="grid-row" style={{ gridTemplateColumns: cols, borderBottom: "1px solid #e6e8ef", background: "#ffffff", ...rowBg }}>

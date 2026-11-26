@@ -9,6 +9,8 @@ export interface ViewItem {
   checked?: boolean;
   role: "menuitem" | "menuitemcheckbox" | "menuitemradio";
   onClick: () => void;
+  /** Draws a separator line above this item. */
+  dividerBefore?: boolean;
 }
 
 function useDismiss(open: boolean, close: () => void, ref: RefObject<HTMLDivElement | null>) {
@@ -48,20 +50,21 @@ function ViewMenu({ items, label }: { items: ViewItem[]; label: string }) {
       </button>
       {open ? (
         <div role="menu" className="menu" style={{ position: "absolute", right: 0, top: 52 }}>
-          {items.map((v) => (
+          {items.map((v) => [
+            v.dividerBefore ? <div key={`${v.label}-sep`} className="menusep" /> : null,
             <button
               key={v.label}
               role={v.role}
               aria-checked={v.role === "menuitem" ? undefined : !!v.checked}
               className="menuitem"
               onClick={() => {
-                if (v.role === "menuitem") close();
+                if (v.role !== "menuitemcheckbox") close();
                 v.onClick();
               }}
             >
               {(v.checked ? "✓ " : "") + v.label}
-            </button>
-          ))}
+            </button>,
+          ])}
         </div>
       ) : null}
     </div>

@@ -70,6 +70,7 @@ model Style {
   id            String    @id @default(cuid())
   pdNumber      String    @unique
   collection    String    @default("")
+  color         String    @default("")
   // Required by the API on create/edit; nullable only for styles imported from monday.com without one.
   lineBuilderId String?
   lineBuilder   User?     @relation("LineBuilder", fields: [lineBuilderId], references: [id])

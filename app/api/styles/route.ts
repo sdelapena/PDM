@@ -23,6 +23,7 @@ export const POST = handler(async (req) => {
     const styleId = await createStyle(tx, {
       pdNumber,
       collection: h.collection,
+      color: h.color,
       lineBuilderId: h.lineBuilderId,
       t1CompanyId: factory.id,
       photo: h.photo,

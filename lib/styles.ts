@@ -25,6 +25,7 @@ export function serializeStyle(s: FullStyle) {
     id: s.id,
     pdNumber: s.pdNumber,
     collection: s.collection,
+    color: s.color,
     lineBuilderId: s.lineBuilderId,
     lineBuilderName: s.lineBuilder?.name ?? null,
     factoryId: s.t1CompanyId,
@@ -122,6 +123,7 @@ async function defaultOwnerId(tx: Tx, step: Step, factoryId: string): Promise<st
 export interface NewStyle {
   pdNumber: string;
   collection: string;
+  color?: string;
   lineBuilderId: string | null;
   t1CompanyId: string;
   photo: string | null;
@@ -134,6 +136,7 @@ export async function createStyle(tx: Tx, data: NewStyle): Promise<string> {
     data: {
       pdNumber: data.pdNumber,
       collection: data.collection,
+      color: data.color ?? "",
       lineBuilderId: data.lineBuilderId,
       t1CompanyId: data.t1CompanyId,
       photo: data.photo,

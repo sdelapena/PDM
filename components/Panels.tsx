@@ -42,6 +42,8 @@ export function StyleForm({
   const [factoryId, setFactoryId] = useState(style?.factoryId ?? factories[0]?.id ?? "");
   const [pdNumber, setPdNumber] = useState("");
   const [collection, setCollection] = useState(style?.collection ?? "");
+  // A duplicate is usually another colorway, so it starts without a color.
+  const [color, setColor] = useState(mode === "edit" ? (style?.color ?? "") : "");
   const [lineBuilderId, setLineBuilderId] = useState(style?.lineBuilderId ?? "");
   const [photo, setPhoto] = useState(style?.photo ?? "");
   const [err, setErr] = useState("");
@@ -55,7 +57,7 @@ export function StyleForm({
     if (!lineBuilderId) return setErr("Line Builder is required.");
     setBusy(true);
     setErr("");
-    const payload = { collection, lineBuilderId, photo: photo || null };
+    const payload = { collection, color, lineBuilderId, photo: photo || null };
     try {
       const saved = edit
         ? await api<StyleDTO>(`/api/styles/${style!.id}`, { method: "PATCH", json: payload })
@@ -97,6 +99,10 @@ export function StyleForm({
             </label>
           </>
         )}
+        <label className="formlabel">
+          Color
+          <input className="inp" value={color} maxLength={40} onChange={(e) => setColor(e.target.value)} placeholder="e.g. Black / Tan" />
+        </label>
         <label className="formlabel">
           Collection
           <input className="inp" value={collection} maxLength={80} onChange={(e) => setCollection(e.target.value)} placeholder="e.g. TL ACS" />

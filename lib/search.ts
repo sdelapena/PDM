@@ -16,6 +16,7 @@ interface SearchableStyle {
   id: string;
   pdNumber: string;
   collection: string;
+  color: string;
   lineBuilderName: string | null;
   factory: string;
   subitems: SearchableSub[];
@@ -32,7 +33,7 @@ export function searchStyles(styles: SearchableStyle[], query: string): SearchRe
   if (!q) return null;
   const result: SearchResult = { styles: new Set(), subitems: new Map() };
   for (const s of styles) {
-    const own = [s.pdNumber, s.collection, s.lineBuilderName, s.factory].some((v) => normalize(v).includes(q));
+    const own = [s.pdNumber, s.color, s.collection, s.lineBuilderName, s.factory].some((v) => normalize(v).includes(q));
     const subs = new Set(s.subitems.filter((x) => [x.description, x.supplierName, x.ownerName, x.trackingNumber].some((v) => normalize(v).includes(q))).map((x) => x.id));
     if (own || subs.size) result.styles.add(s.id);
     if (subs.size) result.subitems.set(s.id, subs);

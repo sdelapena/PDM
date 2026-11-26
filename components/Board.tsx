@@ -188,11 +188,11 @@ export function Board() {
   const shown = groups.flatMap((g) => g.rows);
   const pic = showPics ? "66px " : "";
   const cols = area
-    ? `${pic}130px 150px 120px repeat(${AREA_VIEWS[area].steps.length}, ${STEP_COL_WIDTH}px)`
+    ? `${pic}130px 120px 150px 120px repeat(${AREA_VIEWS[area].steps.length}, ${STEP_COL_WIDTH}px)`
     : priceView
-      ? `${pic}130px 150px 130px 120px 140px 140px 140px 150px minmax(0,1fr)`
-      : `44px ${pic}130px 170px 150px 176px 120px 112px minmax(0,1fr)`;
-  const tableWidth = area ? 400 + AREA_VIEWS[area].steps.length * STEP_COL_WIDTH : priceView ? 1100 : 940;
+      ? `${pic}130px 120px 150px 130px 120px 140px 140px 140px 150px minmax(0,1fr)`
+      : `44px ${pic}130px 130px 160px 140px 176px 120px 152px minmax(0,1fr)`;
+  const tableWidth = area ? 520 + AREA_VIEWS[area].steps.length * STEP_COL_WIDTH : priceView ? 1220 : 1090;
   // In the wide area views the photo and PD # stay visible while scrolling sideways.
   const sticky = (left: number): React.CSSProperties | undefined => (area ? { position: "sticky", left, zIndex: 2, background: "inherit" } : undefined);
   const panelStyle = panelStyleId ? data.styles.find((s) => s.id === panelStyleId) : undefined;
@@ -349,6 +349,7 @@ export function Board() {
             {priceView || area ? null : <div className="cell" />}
             {showPics ? <div className="cell" style={sticky(0)}>Photo</div> : null}
             <div className="cell" style={sticky(showPics ? 66 : 0)}>PD # / SKU</div>
+            <div className="cell">Color</div>
             <div className="cell">Collection</div>
             <div className="cell">Line Builder</div>
             {priceView || area ? null : <div className="cell">Progress</div>}
@@ -409,6 +410,7 @@ export function Board() {
                     <div key={s.id} className="grid-row" style={{ gridTemplateColumns: cols, alignItems: "stretch", borderBottom: "1px solid #e6e8ef", background: "#ffffff", ...rowBg }}>
                       {photoCell}
                       <span className="cell" style={{ fontWeight: 600, paddingTop: 12, boxShadow: "inset -1px 0 0 #e3e6ee", ...sticky(showPics ? 66 : 0) }} title={s.pdNumber}>{s.pdNumber}</span>
+                      <span className="cell" style={{ paddingTop: 12 }} title={s.color}>{s.color}</span>
                       <span className="cell" style={{ paddingTop: 12 }} title={s.collection}>{s.collection}</span>
                       <span className="cell" style={{ paddingTop: 12 }}>{s.lineBuilderName ?? "—"}</span>
                       <AreaCells area={area} style={s} readOnly={!perms.edit} users={data.users} suppliers={data.t2Companies} today={today} onPatch={(subId, patch, optimistic) => patchSub(s.id, subId, patch, optimistic)} onError={setToast} />
@@ -420,6 +422,7 @@ export function Board() {
                     <div key={s.id} className="grid-row" style={{ gridTemplateColumns: cols, borderBottom: "1px solid #e6e8ef", background: "#ffffff", ...rowBg }}>
                       {photoCell}
                       <span className="cell" style={{ fontWeight: 600 }} title={s.pdNumber}>{s.pdNumber}</span>
+                      <span className="cell" title={s.color}>{s.color}</span>
                       <span className="cell" title={s.collection}>{s.collection}</span>
                       <span className="cell">{s.lineBuilderName ?? "—"}</span>
                       <span className="cell"><span style={pillStyle(ui)}>{ui.label}</span></span>
@@ -439,6 +442,7 @@ export function Board() {
                       </span>
                       {photoCell}
                       <span className="cell" style={{ fontWeight: 600 }} title={s.pdNumber}>{s.pdNumber}</span>
+                      <span className="cell" title={s.color}>{s.color}</span>
                       <span className="cell" title={s.collection}>{s.collection}</span>
                       <span className="cell">{s.lineBuilderName ?? "—"}</span>
                       <span className="cell" style={{ overflow: "visible" }}>
@@ -468,6 +472,19 @@ export function Board() {
                             </span>
                           ) : null}
                         </button>
+                        {perms.edit ? (
+                          <button
+                            aria-label={`Edit ${s.pdNumber}`}
+                            title="Edit"
+                            onClick={(e) => { e.stopPropagation(); setPanel({ kind: "edit", styleId: s.id }); }}
+                            style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 32, minWidth: 40, padding: "0 8px", border: "1px solid #dfe2ea", borderRadius: 6, background: "#ffffff", cursor: "pointer" }}
+                          >
+                            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                              <path d="M10.8 2.7l2.5 2.5L5.6 12.9 2.5 13.5l.6-3.1 7.7-7.7z" fill="none" stroke="#1c2033" strokeWidth="1.4" strokeLinejoin="round" />
+                              <path d="M9.3 4.2l2.5 2.5" stroke="#1c2033" strokeWidth="1.4" />
+                            </svg>
+                          </button>
+                        ) : null}
                         <button aria-label={`Actions for ${s.pdNumber}`} aria-haspopup="true" aria-expanded={rowMenu?.id === s.id} onMouseDown={(e) => e.stopPropagation()} onClick={(e) => openRowMenu(e, s.id)} style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 32, minWidth: 44, padding: "0 10px", border: "1px solid #dfe2ea", borderRadius: 6, background: "#ffffff", cursor: "pointer" }}>
                           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
                             <path d="M2.5 4h11M2.5 8h11M2.5 12h11" fill="none" stroke="#1c2033" strokeWidth="1.6" strokeLinecap="round" />
@@ -497,7 +514,6 @@ export function Board() {
         <div ref={menuRef} role="menu" className="menu" style={{ position: "fixed", right: rowMenu.right, top: rowMenu.top, bottom: rowMenu.bottom, minWidth: 210, zIndex: 45 }}>
           {perms.edit ? <button role="menuitem" className="menuitem" style={rowItem} onClick={menuAction(() => setPanel({ kind: "notifications", styleId: menuStyle.id }))}>Notifications{count(menuStyle.subscribers)}</button> : null}
           <button role="menuitem" className="menuitem" style={rowItem} onClick={menuAction(() => setPanel({ kind: "history", styleId: menuStyle.id }))}>History</button>
-          {perms.edit ? <button role="menuitem" className="menuitem" style={rowItem} onClick={menuAction(() => setPanel({ kind: "edit", styleId: menuStyle.id }))}>Edit</button> : null}
           {perms.manageStyles ? <button role="menuitem" className="menuitem" style={rowItem} onClick={menuAction(() => setPanel({ kind: "duplicate", styleId: menuStyle.id }))}>Duplicate</button> : null}
           {perms.manageStyles && !menuStyle.cancelled ? (
             <>

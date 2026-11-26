@@ -5,6 +5,7 @@ import { isStoredPhotoUrl } from "./storage";
 /** Validates the header fields shared by Add style and Edit. */
 export async function parseHeader(b: Record<string, unknown>) {
   const collection = str(b.collection ?? "", 80);
+  const color = str(b.color ?? "", 40);
   const lineBuilderId = typeof b.lineBuilderId === "string" ? b.lineBuilderId : "";
   if (!lineBuilderId) throw new HttpError(400, "Line Builder is required.");
   const lb = await db.user.findUnique({ where: { id: lineBuilderId } });
@@ -15,5 +16,5 @@ export async function parseHeader(b: Record<string, unknown>) {
     if (!isStoredPhotoUrl(b.photo)) throw new HttpError(400, "Invalid photo.");
     photo = b.photo;
   }
-  return { collection, lineBuilderId, lineBuilderName: lb.name, photo };
+  return { collection, color, lineBuilderId, lineBuilderName: lb.name, photo };
 }

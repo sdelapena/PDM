@@ -17,6 +17,7 @@ export const PATCH = handler(async (req, ctx: Ctx) => {
     const log = (field: string, label: string, oldValue: string, newValue: string) =>
       addHistory(tx, id, me.id, `${label} → ${newValue || "—"}`, { field, oldValue, newValue });
     if (h.collection !== style.collection) await log("collection", "Collection", style.collection, h.collection);
+    if (h.color !== style.color) await log("color", "Color", style.color, h.color);
     if (h.lineBuilderId !== style.lineBuilderId) {
       await log("lineBuilder", "Line Builder", style.lineBuilder?.name ?? "", h.lineBuilderName);
       await tx.notificationSubscription.upsert({
@@ -29,7 +30,7 @@ export const PATCH = handler(async (req, ctx: Ctx) => {
 
     await tx.style.update({
       where: { id },
-      data: { collection: h.collection, lineBuilderId: h.lineBuilderId, photo: h.photo },
+      data: { collection: h.collection, color: h.color, lineBuilderId: h.lineBuilderId, photo: h.photo },
     });
   });
   return serializeStyle(await loadStyle(me, id));

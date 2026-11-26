@@ -1,13 +1,14 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { FINAL_PRICE_STEP, PROTO_PRICE_STEP, SECTIONS } from "@/lib/catalog";
-import { fmtPrice, latestRounds, SECTION_STATE_UI, sectionStates, STYLE_STATUS_UI, styleStatus, todayISO, type StyleStatus } from "@/lib/logic";
+import { SECTIONS } from "@/lib/catalog";
+import { SECTION_STATE_UI, sectionStates, STYLE_STATUS_UI, styleStatus, todayISO, type StyleStatus } from "@/lib/logic";
 import type { StyleDTO } from "@/lib/styles";
 import { DiscussionPanel, HistoryPanel, Legend, NotificationsPanel, StyleForm, type UserLite } from "./Panels";
 import { Shell, type ViewItem } from "./Shell";
 import { Subitems, type SubPatch } from "./Subitems";
 import { commitmentsFor, T2Commitments } from "./T2Commitments";
+import { PRICE_COLUMNS, PriceCells } from "./PriceRow";
 import { commitmentMatches, searchStyles } from "@/lib/search";
 import { api, ConfirmDialog, pillStyle, Toast } from "./ui";
 
@@ -40,6 +41,7 @@ export function Board() {
   const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(new Set());
   const [hideFinalized, setHideFinalized] = useState(false);
   const [showPics, setShowPics] = useState(false);
+  const [priceView, setPriceView] = useState(false);
   const [rowMenu, setRowMenu] = useState<{ id: string; right: number; top?: number; bottom?: number } | null>(null);
   const [panel, setPanel] = useState<Panel | null>(null);
   const [confirm, setConfirm] = useState<{ kind: "cancel" | "delete"; styleId: string } | null>(null);
@@ -123,8 +125,7 @@ export function Board() {
     if (!data) return null;
     const rows = data.styles.map((s) => {
       const status = styleStatus(s.subitems, s.cancelled, today);
-      const latest = latestRounds(s.subitems);
-      return { s, status, sections: sectionStates(s.subitems, today), proto: fmtPrice(latest.get(PROTO_PRICE_STEP)?.price), final: fmtPrice(latest.get(FINAL_PRICE_STEP)?.price) };
+      return { s, status, sections: sectionStates(s.subitems, today) };
     });
     const search = searchStyles(data.styles, query);
     // With a search, counts and lists only include matching styles.
@@ -179,7 +180,10 @@ export function Board() {
       };
     });
   const shown = groups.flatMap((g) => g.rows);
-  const cols = `44px ${showPics ? "66px " : ""}116px 130px 140px 176px 120px 100px 100px 112px minmax(0,1fr)`;
+  const pic = showPics ? "66px " : "";
+  const cols = priceView
+    ? `${pic}130px 150px 130px 120px 140px 140px 140px 150px minmax(0,1fr)`
+    : `44px ${pic}130px 170px 150px 176px 120px 112px minmax(0,1fr)`;
   const panelStyle = panelStyleId ? data.styles.find((s) => s.id === panelStyleId) : undefined;
   const confirmStyle = confirm ? data.styles.find((s) => s.id === confirm.styleId) : undefined;
   const menuStyle = rowMenu ? data.styles.find((s) => s.id === rowMenu.id) : undefined;
@@ -195,8 +199,8 @@ export function Board() {
     },
     { label: "Hide Finalized", role: "menuitemcheckbox", checked: hideFinalized, onClick: () => setHideFinalized(!hideFinalized) },
     { label: "Collapse all", role: "menuitem", onClick: () => setOpen(new Set()) },
-    { label: "With picture", role: "menuitemradio", checked: showPics, onClick: () => setShowPics(true) },
-    { label: "Without picture", role: "menuitemradio", checked: !showPics, onClick: () => setShowPics(false) },
+    { label: showPics ? "Without picture" : "With picture", role: "menuitem", onClick: () => setShowPics(!showPics) },
+    { label: priceView ? "Standard View" : "Price View", role: "menuitem", onClick: () => setPriceView(!priceView) },
   ];
 
   function toggleGroup(key: string) {
@@ -251,7 +255,16 @@ export function Board() {
   const rowItem = { minHeight: 40 } as const;
 
   return (
-    <Shell heading="Justin" userName={me.name} admin={perms.admin} onAdd={perms.manageStyles && factories.length ? () => setPanel({ kind: "add" }) : undefined} viewItems={viewItems}>
+    <Shell heading="Justin" userName={me.name} admin={perms.admin} onAdd={perms.manageStyles && factories.length ? () => setPanel({ kind: "add" }) : undefined}
+      viewItems={viewItems}
+      viewLabel={priceView ? "Price View" : "View"}
+      search={{
+        value: query,
+        onChange: setQuery,
+        label: activeT2 ? "Search commitments" : "Search styles",
+        placeholder: activeT2 ? "Search PD #, factory, subitem, owner…" : "Search SKU, collection, leather, supplier…",
+      }}
+    >
       <div role="tablist" aria-label="Factories" style={{ display: "flex", flexWrap: "wrap", gap: 4, borderBottom: "1px solid #dcdfe8" }}>
         {tabs.map((t) => {
           const active = t.id === activeTab;
@@ -303,23 +316,6 @@ export function Board() {
             </div>
           </>
         ) : null}
-        <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", padding: "4px 0" }}>
-          <div style={{ position: "relative", display: "flex", alignItems: "center" }}>
-            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style={{ position: "absolute", left: 10 }}>
-              <circle cx="7" cy="7" r="4.5" fill="none" stroke="#6b7086" strokeWidth="1.6" />
-              <path d="M10.5 10.5L14 14" stroke="#6b7086" strokeWidth="1.6" strokeLinecap="round" />
-            </svg>
-            <input
-              type="search"
-              aria-label={activeT2 ? "Search commitments" : "Search styles"}
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder={activeT2 ? "Search PD #, factory, subitem, owner…" : "Search SKU, collection, leather, supplier…"}
-              className="fld"
-              style={{ width: 300, maxWidth: "70vw", height: 36, paddingLeft: 32, fontSize: 14 }}
-            />
-          </div>
-        </div>
       </div>
 
       {activeT2 ? (
@@ -331,18 +327,16 @@ export function Board() {
         </>
       ) : (
       <div className="tablewrap">
-        <div style={{ minWidth: showPics ? 1168 : 1102 }}>
+        <div style={{ minWidth: (priceView ? 1100 : 940) + (showPics ? 66 : 0) }}>
           <div className="grid-row thead" style={{ gridTemplateColumns: cols }}>
-            <div className="cell" />
+            {priceView ? null : <div className="cell" />}
             {showPics ? <div className="cell">Photo</div> : null}
             <div className="cell">PD # / SKU</div>
             <div className="cell">Collection</div>
             <div className="cell">Line Builder</div>
-            <div className="cell">Progress</div>
+            {priceView ? null : <div className="cell">Progress</div>}
             <div className="cell">Status</div>
-            <div className="cell">Proto Price</div>
-            <div className="cell">Final Price</div>
-            <div className="cell" style={{ textAlign: "center" }}>Actions</div>
+            {priceView ? PRICE_COLUMNS.map((c) => <div key={c.step} className="cell">{c.label}</div>) : <div className="cell" style={{ textAlign: "center" }}>Actions</div>}
           </div>
 
           {groups.map((g) => (
@@ -368,11 +362,39 @@ export function Board() {
                     <span style={{ fontSize: 13, fontWeight: 700, color: c.name ? "#1c2033" : "#5a6075" }}>{c.name || "No collection"}</span>
                     <span style={{ fontSize: 12, color: "#5a6075" }}>{c.total} styles · {c.risk} at risk</span>
                   </button>
-                  {collapsed ? null : c.rows.map(({ s, status, sections, proto, final }) => {
+                  {collapsed ? null : c.rows.map(({ s, status, sections }) => {
                 const hits = view.search?.subitems.get(s.id);
                 const isOpen = open.has(s.id) || !!hits;
                 const ui = STYLE_STATUS_UI[status as StyleStatus];
                 const rowBg = status === "FINALIZED" ? { background: "#eef9f2" } : status === "CANCELLED" ? { background: "#c9cdd6", color: "#2a2e3b" } : {};
+                const photoCell = showPics ? (
+                  <span className="cell" style={{ padding: "6px 8px", overflow: "visible" }}>
+                    {s.photo ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={s.photo} alt={`Photo of ${s.pdNumber}`} style={{ width: 50, height: 50, objectFit: "cover", borderRadius: 6, border: "1px solid #dfe2ea", display: "block" }} />
+                    ) : (
+                      <span style={{ width: 50, height: 50, boxSizing: "border-box", border: "1px dashed #c3c8d4", borderRadius: 6, background: "#f6f7fa", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                        <svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true">
+                          <rect x="2" y="3" width="12" height="10" rx="1.5" fill="none" stroke="#9aa0b2" strokeWidth="1.3" />
+                          <circle cx="6" cy="6.5" r="1.2" fill="#9aa0b2" />
+                          <path d="M3 12l3.5-3.5 2.5 2.5 2-2 2.5 2.5" fill="none" stroke="#9aa0b2" strokeWidth="1.3" strokeLinejoin="round" />
+                        </svg>
+                      </span>
+                    )}
+                  </span>
+                ) : null;
+                if (priceView) {
+                  return (
+                    <div key={s.id} className="grid-row" style={{ gridTemplateColumns: cols, borderBottom: "1px solid #e6e8ef", background: "#ffffff", ...rowBg }}>
+                      {photoCell}
+                      <span className="cell" style={{ fontWeight: 600 }} title={s.pdNumber}>{s.pdNumber}</span>
+                      <span className="cell" title={s.collection}>{s.collection}</span>
+                      <span className="cell">{s.lineBuilderName ?? "—"}</span>
+                      <span className="cell"><span style={pillStyle(ui)}>{ui.label}</span></span>
+                      <PriceCells style={s} readOnly={!perms.edit} onPatch={(subId, patch) => patchSub(s.id, subId, patch)} />
+                    </div>
+                  );
+                }
                 return (
                   <div key={s.id}>
                     <div className="rowbtn grid-row" style={{ gridTemplateColumns: cols, ...rowBg }} onClick={() => toggle(s.id)}>
@@ -383,22 +405,7 @@ export function Board() {
                           </svg>
                         </button>
                       </span>
-                      {showPics ? (
-                        <span className="cell" style={{ padding: "6px 8px", overflow: "visible" }}>
-                          {s.photo ? (
-                            // eslint-disable-next-line @next/next/no-img-element
-                            <img src={s.photo} alt={`Photo of ${s.pdNumber}`} style={{ width: 50, height: 50, objectFit: "cover", borderRadius: 6, border: "1px solid #dfe2ea", display: "block" }} />
-                          ) : (
-                            <span style={{ width: 50, height: 50, boxSizing: "border-box", border: "1px dashed #c3c8d4", borderRadius: 6, background: "#f6f7fa", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                              <svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true">
-                                <rect x="2" y="3" width="12" height="10" rx="1.5" fill="none" stroke="#9aa0b2" strokeWidth="1.3" />
-                                <circle cx="6" cy="6.5" r="1.2" fill="#9aa0b2" />
-                                <path d="M3 12l3.5-3.5 2.5 2.5 2-2 2.5 2.5" fill="none" stroke="#9aa0b2" strokeWidth="1.3" strokeLinejoin="round" />
-                              </svg>
-                            </span>
-                          )}
-                        </span>
-                      ) : null}
+                      {photoCell}
                       <span className="cell" style={{ fontWeight: 600 }} title={s.pdNumber}>{s.pdNumber}</span>
                       <span className="cell" title={s.collection}>{s.collection}</span>
                       <span className="cell">{s.lineBuilderName ?? "—"}</span>
@@ -412,8 +419,6 @@ export function Board() {
                         </span>
                       </span>
                       <span className="cell"><span style={pillStyle(ui)}>{ui.label}</span></span>
-                      <span className="cell" style={{ fontVariantNumeric: "tabular-nums" }}>{proto}</span>
-                      <span className="cell" style={{ fontVariantNumeric: "tabular-nums" }}>{final}</span>
                       <span className="cell" style={{ overflow: "visible", display: "flex", justifyContent: "center", alignItems: "center", gap: 6 }}>
                         <button
                           aria-label={`Discussion for ${s.pdNumber}${data.unread[s.id] ? `, ${data.unread[s.id]} unread` : ""}`}

@@ -25,7 +25,14 @@ function useDismiss(open: boolean, close: () => void, ref: RefObject<HTMLDivElem
   }, [open, close, ref]);
 }
 
-function ViewMenu({ items }: { items: ViewItem[] }) {
+export interface SearchBox {
+  value: string;
+  onChange: (v: string) => void;
+  label: string;
+  placeholder: string;
+}
+
+function ViewMenu({ items, label }: { items: ViewItem[]; label: string }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const close = () => setOpen(false);
@@ -37,7 +44,7 @@ function ViewMenu({ items }: { items: ViewItem[] }) {
           <path d="M1.5 8s2.5-4.5 6.5-4.5S14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8z" fill="none" stroke="#1c2033" strokeWidth="1.5" strokeLinejoin="round" />
           <circle cx="8" cy="8" r="2" fill="none" stroke="#1c2033" strokeWidth="1.5" />
         </svg>
-        View
+        {label}
       </button>
       {open ? (
         <div role="menu" className="menu" style={{ position: "absolute", right: 0, top: 52 }}>
@@ -67,6 +74,8 @@ export function Shell({
   admin,
   onAdd,
   viewItems,
+  viewLabel = "View",
+  search,
   showHome = true,
   children,
 }: {
@@ -75,6 +84,8 @@ export function Shell({
   admin?: boolean;
   onAdd?: () => void;
   viewItems?: ViewItem[];
+  viewLabel?: string;
+  search?: SearchBox;
   showHome?: boolean;
   children: ReactNode;
 }) {
@@ -98,15 +109,29 @@ export function Shell({
           <h1 style={{ margin: 0, fontSize: 30, fontWeight: 700, letterSpacing: "-0.01em" }}>{heading}</h1>
         </div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" }}>
-          <span style={{ fontSize: 13, color: "#4a5068" }}>
-            Signed in as <strong style={{ color: "#1c2033" }}>{userName}</strong>
-          </span>
+          {search ? (
+            <div style={{ position: "relative", display: "flex", alignItems: "center" }}>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style={{ position: "absolute", left: 12 }}>
+                <circle cx="7" cy="7" r="4.5" fill="none" stroke="#6b7086" strokeWidth="1.6" />
+                <path d="M10.5 10.5L14 14" stroke="#6b7086" strokeWidth="1.6" strokeLinecap="round" />
+              </svg>
+              <input
+                type="search"
+                aria-label={search.label}
+                value={search.value}
+                onChange={(e) => search.onChange(e.target.value)}
+                placeholder={search.placeholder}
+                className="inp"
+                style={{ width: 300, maxWidth: "calc(100vw - 32px)", paddingLeft: 36 }}
+              />
+            </div>
+          ) : null}
           {onAdd ? (
             <button className="tbtn btn-primary" onClick={onAdd}>
               + Add style
             </button>
           ) : null}
-          {viewItems ? <ViewMenu items={viewItems} /> : null}
+          {viewItems ? <ViewMenu items={viewItems} label={viewLabel} /> : null}
           <div ref={ref} style={{ position: "relative" }}>
             <button className="tbtn btn-secondary" style={{ display: "inline-flex", alignItems: "center", gap: 8 }} onClick={() => setOpen(!open)} aria-expanded={open} aria-haspopup="true">
               <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
@@ -116,6 +141,10 @@ export function Shell({
             </button>
             {open ? (
               <div role="menu" className="menu" style={{ position: "absolute", right: 0, top: 52 }}>
+                <div style={{ fontSize: 12, color: "#5a6075", padding: "6px 12px 8px" }}>
+                  Signed in as <strong style={{ color: "#1c2033" }}>{userName}</strong>
+                </div>
+                <div className="menusep" />
                 {showHome ? (
                   <Link role="menuitem" className="menuitem" style={{ textDecoration: "none" }} href="/" onClick={close}>
                     Home
